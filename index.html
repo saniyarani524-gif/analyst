@@ -1,0 +1,1898 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Two-Week Content Strategy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;650;700&display=swap">
+<style>
+/* ============================================================
+   DESIGN SYSTEM
+   Editorial / consulting-report aesthetic.
+   Ink + warm paper + copper + deep teal.
+   ============================================================ */
+:root{
+  --ink:#101826;
+  --ink-2:#1B2534;
+  --paper:#FAF7F2;
+  --paper-2:#F2EDE4;
+  --card:#FFFFFF;
+  --copper:#B5653C;
+  --copper-soft:#F0DCCF;
+  --teal:#17463F;
+  --teal-soft:#D9E6E3;
+  --gold:#A98B4F;
+  --gold-soft:#F0E7D3;
+  --slate:#5F6B7A;
+  --line:#E0D8CB;
+  --line-2:#EDE7DC;
+  --white:#fff;
+
+  --sans:"Inter","SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --serif:"Georgia","Iowan Old Style","Times New Roman",serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+
+  --shadow-sm:0 1px 2px rgba(16,24,38,.05),0 2px 8px rgba(16,24,38,.04);
+  --shadow-md:0 2px 6px rgba(16,24,38,.06),0 18px 40px -12px rgba(16,24,38,.14);
+  --shadow-lg:0 4px 12px rgba(16,24,38,.07),0 40px 80px -24px rgba(16,24,38,.24);
+  --radius:14px;
+  --maxw:1180px;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--sans);
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.62;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+
+/* ---------- Progress + Nav ---------- */
+#progress{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--copper),var(--teal));width:0;z-index:200;transition:width .1s linear}
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:150;
+  background:rgba(250,247,242,.86);
+  backdrop-filter:blur(14px) saturate(140%);
+  -webkit-backdrop-filter:blur(14px) saturate(140%);
+  border-bottom:1px solid var(--line);
+}
+.nav-in{max-width:var(--maxw);margin:0 auto;padding:0 28px;height:60px;display:flex;align-items:center;gap:26px}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand-mark{width:30px;height:30px;border-radius:8px;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:14px;letter-spacing:.02em}
+.brand-txt{font-size:12.5px;line-height:1.25;font-weight:650;letter-spacing:-.01em}
+.brand-txt span{display:block;font-weight:450;color:var(--slate);font-size:11px}
+.nav-links{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{
+  font-size:12.5px;color:var(--slate);text-decoration:none;padding:7px 11px;border-radius:8px;
+  white-space:nowrap;transition:all .18s ease;font-weight:500;
+}
+.nav-links a:hover{color:var(--ink);background:var(--paper-2)}
+.nav-links a.active{color:var(--ink);background:var(--white);box-shadow:var(--shadow-sm);font-weight:600}
+.nav-cta{margin-left:8px;flex:0 0 auto}
+
+/* ---------- Type ---------- */
+.eyebrow{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--copper);font-weight:600;display:flex;align-items:center;gap:10px;
+}
+.eyebrow::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--copper-soft),transparent)}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;letter-spacing:-.02em;line-height:1.14;color:var(--ink)}
+h1{font-size:clamp(2.5rem,5.6vw,4.35rem)}
+h2{font-size:clamp(1.85rem,3.4vw,2.85rem)}
+h3{font-size:1.32rem}
+h4{font-size:1.05rem}
+p{color:#39424F}
+.lede{font-size:clamp(1.03rem,1.5vw,1.18rem);color:#4A5563;max-width:70ch;line-height:1.72}
+.small{font-size:13px;color:var(--slate);line-height:1.55}
+.tnum{font-variant-numeric:tabular-nums}
+
+/* ---------- Layout ---------- */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+section{padding:84px 0;position:relative}
+section+section{border-top:1px solid var(--line-2)}
+.sec-head{margin-bottom:40px;max-width:840px}
+.sec-head h2{margin:14px 0 12px}
+.grid{display:grid;gap:22px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g-2-1{grid-template-columns:1.45fr 1fr}
+.g-1-2{grid-template-columns:1fr 1.45fr}
+
+/* ---------- Cover ---------- */
+.cover{
+  background:var(--ink);color:#EAE4DA;position:relative;overflow:hidden;
+  padding:150px 0 84px;
+}
+.cover::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(900px 480px at 12% -10%,rgba(181,101,60,.30),transparent 62%),
+    radial-gradient(760px 520px at 92% 8%,rgba(23,70,63,.55),transparent 60%),
+    radial-gradient(600px 400px at 60% 110%,rgba(169,139,79,.16),transparent 60%);
+}
+.cover::after{
+  content:"";position:absolute;inset:0;opacity:.30;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.42'/%3E%3C/svg%3E");
+}
+.cover-in{position:relative;z-index:2;max-width:var(--maxw);margin:0 auto;padding:0 28px}
+.cover .eyebrow{color:var(--gold)}
+.cover .eyebrow::after{background:linear-gradient(90deg,rgba(169,139,79,.5),transparent)}
+.cover h1{color:#FBF8F2;margin:20px 0 8px;max-width:17ch}
+.cover h1 em{font-style:italic;color:var(--gold)}
+.cover .sub{font-size:clamp(1.02rem,1.6vw,1.22rem);color:#B9B2A6;max-width:62ch;margin-top:18px;line-height:1.68}
+.cover-rule{height:1px;background:linear-gradient(90deg,rgba(255,255,255,.18),transparent);margin:34px 0 30px}
+.cover-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.10);border-radius:12px;overflow:hidden}
+.cstat{background:rgba(16,24,38,.42);padding:18px 20px}
+.cstat b{display:block;font-family:var(--serif);font-size:1.85rem;color:#FBF8F2;letter-spacing:-.02em;font-weight:600}
+.cstat span{display:block;font-size:11px;color:#9C958A;text-transform:uppercase;letter-spacing:.09em;margin-top:4px}
+.cover-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{
+  font-size:11.5px;padding:6px 12px;border-radius:100px;
+  border:1px solid rgba(255,255,255,.16);color:#B9B2A6;background:rgba(255,255,255,.04);
+}
+.chip b{color:#FBF8F2;font-weight:600}
+
+/* ---------- Cards ---------- */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;box-shadow:var(--shadow-sm);position:relative;overflow:hidden;
+  transition:transform .28s cubic-bezier(.2,.7,.3,1),box-shadow .28s ease,border-color .28s ease;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:#D3C9B8}
+.card.accent-top::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--copper)}
+.card.accent-teal::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--teal)}
+.card.accent-gold::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold)}
+.card h3{margin-bottom:9px}
+.card p{font-size:14.5px}
+.card-idx{font-family:var(--mono);font-size:10.5px;letter-spacing:.13em;color:var(--copper);font-weight:600;display:block;margin-bottom:10px}
+
+/* ---------- Figures ---------- */
+.figure{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow-sm)}
+.figure img{border-radius:9px;width:100%}
+.fig-cap{margin-top:15px;padding-top:13px;border-top:1px solid var(--line-2);font-size:12.5px;color:var(--slate);display:flex;gap:11px;align-items:flex-start}
+.fig-cap .n{font-family:var(--mono);font-size:11px;color:var(--copper);font-weight:600;flex:0 0 auto;padding-top:1px}
+.fig-cap b{color:var(--ink);font-weight:600}
+
+/* ---------- Tags / badges ---------- */
+.tag{
+  display:inline-flex;align-items:center;gap:6px;font-size:10.5px;font-weight:650;
+  letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:6px;
+}
+.tag.reach{background:var(--copper-soft);color:#8C4A27}
+.tag.authority{background:var(--teal-soft);color:var(--teal)}
+.tag.conversion{background:var(--gold-soft);color:#7A6132}
+.tag.plat{background:var(--paper-2);color:var(--slate);border:1px solid var(--line)}
+.dot{width:5px;height:5px;border-radius:50%;background:currentColor}
+
+/* ---------- Callout ---------- */
+.callout{
+  background:linear-gradient(180deg,#fff,var(--paper-2));border:1px solid var(--line);
+  border-left:3px solid var(--copper);border-radius:10px;padding:22px 24px;
+}
+.callout.teal{border-left-color:var(--teal)}
+.callout.gold{border-left-color:var(--gold)}
+.callout .lbl{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--copper);font-weight:650;margin-bottom:8px}
+.callout.teal .lbl{color:var(--teal)}
+.callout.gold .lbl{color:var(--gold)}
+.callout p{font-size:14.5px}
+.callout p+p{margin-top:9px}
+
+/* ---------- Tables ---------- */
+.tbl-wrap{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card);box-shadow:var(--shadow-sm)}
+table{width:100%;border-collapse:collapse;font-size:13.4px}
+thead th{
+  background:var(--ink);color:#F2EDE4;text-align:left;padding:12px 14px;font-size:10.5px;
+  letter-spacing:.11em;text-transform:uppercase;font-weight:650;white-space:nowrap;
+}
+tbody td{padding:12px 14px;border-bottom:1px solid var(--line-2);vertical-align:top;color:#39424F}
+tbody tr:last-child td{border-bottom:none}
+tbody tr{transition:background .15s}
+tbody tr:hover{background:#FBF9F5}
+td.date{font-family:var(--mono);font-size:12px;color:var(--ink);font-weight:600;white-space:nowrap}
+td.title{color:var(--ink);font-weight:550}
+td.kpi{font-family:var(--mono);font-size:11.5px;color:var(--slate)}
+.tbl-scroll{overflow-x:auto}
+
+/* ---------- Filter ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px}
+.fbtn{
+  font-size:12.5px;font-weight:550;padding:7px 14px;border-radius:100px;cursor:pointer;
+  border:1px solid var(--line);background:var(--card);color:var(--slate);transition:all .18s ease;
+  font-family:var(--sans);
+}
+.fbtn:hover{border-color:var(--copper);color:var(--ink)}
+.fbtn.on{background:var(--ink);border-color:var(--ink);color:#F2EDE4}
+.filters .sep{width:1px;height:20px;background:var(--line);margin:0 6px}
+
+/* ---------- KPI tiles ---------- */
+.kpi-tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;box-shadow:var(--shadow-sm)}
+.kpi-tile .lab{font-size:10.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--slate);font-weight:650}
+.kpi-tile .val{font-family:var(--serif);font-size:2.05rem;margin:7px 0 2px;letter-spacing:-.02em;font-weight:600}
+.kpi-tile .note{font-size:12px;color:var(--slate);line-height:1.5}
+
+/* ---------- Bars ---------- */
+.meter{height:7px;border-radius:4px;background:var(--paper-2);overflow:hidden;margin-top:9px}
+.meter i{display:block;height:100%;border-radius:4px;background:var(--copper)}
+.meter.teal i{background:var(--teal)} .meter.gold i{background:var(--gold)}
+
+/* ---------- Script block ---------- */
+.script{background:#0F1725;border-radius:var(--radius);padding:28px;color:#DCE3EC;box-shadow:var(--shadow-lg)}
+.script .s-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.10);margin-bottom:20px;flex-wrap:wrap}
+.script h3{color:#FBF8F2}
+.script .meta{font-family:var(--mono);font-size:11px;color:#8A97A8;letter-spacing:.06em}
+.beat{display:grid;grid-template-columns:82px 1fr;gap:18px;padding:15px 0;border-bottom:1px dashed rgba(255,255,255,.10)}
+.beat:last-child{border-bottom:none}
+.beat .t{font-family:var(--mono);font-size:11px;color:var(--gold);padding-top:2px;font-weight:600}
+.beat .lbl{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;color:#7E8B9C;margin-bottom:6px}
+.beat .spk{font-size:14.8px;color:#E8EDF3;line-height:1.68}
+.beat .spk em{color:var(--gold);font-style:normal;font-weight:600}
+.beat .vis{font-size:12.5px;color:#93A0B0;margin-top:7px;display:flex;gap:7px}
+.beat .vis::before{content:"▸";color:var(--copper)}
+
+/* ---------- Post mock ---------- */
+.post-mock{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-md)}
+.post-head{display:flex;gap:12px;padding:18px 22px;border-bottom:1px solid var(--line-2);align-items:center}
+.avatar{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--copper),var(--teal));display:grid;place-items:center;color:#fff;font-weight:700;font-family:var(--serif);flex:0 0 auto}
+.post-head .who{font-size:13.6px;font-weight:650;color:var(--ink)}
+.post-head .where{font-size:11.5px;color:var(--slate)}
+.post-body{padding:22px;white-space:pre-line;font-size:14.6px;line-height:1.78;color:#333D4A}
+.post-body strong{color:var(--ink);font-weight:650}
+.post-tags{padding:0 22px 20px;font-size:13px;color:#2F6E63;font-weight:600;letter-spacing:.01em}
+.post-stats{display:flex;gap:20px;padding:12px 22px;background:var(--paper-2);font-size:11.5px;color:var(--slate);border-top:1px solid var(--line-2);flex-wrap:wrap}
+.post-stats b{color:var(--ink);font-weight:650}
+
+/* ---------- Copy button ---------- */
+.copy-btn{
+  font-family:var(--sans);font-size:11.5px;font-weight:600;cursor:pointer;
+  border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#DCE3EC;
+  padding:6px 12px;border-radius:7px;transition:all .18s ease;white-space:nowrap;
+}
+.copy-btn:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.34)}
+.copy-btn.done{background:var(--teal);border-color:var(--teal);color:#fff}
+.copy-btn.light{border-color:var(--line);background:var(--card);color:var(--slate)}
+.copy-btn.light:hover{border-color:var(--ink);color:var(--ink);background:var(--paper-2)}
+
+/* ---------- Simulator ---------- */
+.sim{background:var(--ink);border-radius:var(--radius);padding:30px;color:#E4E9F0;box-shadow:var(--shadow-lg)}
+.sim h3{color:#FBF8F2}
+.sim-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.slider-row{margin-bottom:19px}
+.slider-row .lab{display:flex;justify-content:space-between;align-items:baseline;font-size:12.5px;color:#A9B4C2;margin-bottom:8px}
+.slider-row .lab b{font-family:var(--mono);font-size:13px;color:var(--gold);font-weight:600}
+input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:4px;border-radius:3px;background:rgba(255,255,255,.16);outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:17px;height:17px;border-radius:50%;background:var(--gold);cursor:pointer;border:3px solid var(--ink);box-shadow:0 0 0 1px var(--gold)}
+input[type=range]::-moz-range-thumb{width:15px;height:15px;border-radius:50%;background:var(--gold);cursor:pointer;border:3px solid var(--ink)}
+.sim-out{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.10);border-radius:12px;overflow:hidden}
+.sim-cell{background:rgba(16,24,38,.5);padding:16px 18px}
+.sim-cell .lab{font-size:10px;letter-spacing:.11em;text-transform:uppercase;color:#8A97A8;font-weight:650}
+.sim-cell .val{font-family:var(--serif);font-size:1.72rem;color:#FBF8F2;margin-top:5px;font-weight:600}
+.sim-cell.hero{background:linear-gradient(135deg,rgba(181,101,60,.28),rgba(16,24,38,.5))}
+.sim-cell.hero .val{color:var(--gold)}
+.sim-note{margin-top:16px;font-size:12px;color:#8A97A8;line-height:1.6}
+
+/* ---------- Steps / rules ---------- */
+.rule{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;box-shadow:var(--shadow-sm)}
+.rule .cond{font-family:var(--mono);font-size:11.5px;color:var(--copper);font-weight:600;margin-bottom:8px;letter-spacing:.02em}
+.rule .act{font-size:14.2px;color:#39424F}
+.rule .act b{color:var(--ink)}
+
+/* ---------- Timeline / roadmap ---------- */
+.road{position:relative;padding-left:30px}
+.road::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:2px;background:linear-gradient(180deg,var(--copper),var(--teal),var(--gold))}
+.road-item{position:relative;margin-bottom:30px}
+.road-item::before{content:"";position:absolute;left:-26px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--paper);border:2.5px solid var(--copper)}
+.road-item:nth-child(2)::before{border-color:var(--teal)}
+.road-item:nth-child(3)::before{border-color:var(--gold)}
+.road-item .when{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);font-weight:600}
+
+/* ---------- Accordion ---------- */
+.acc{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden;box-shadow:var(--shadow-sm)}
+.acc + .acc{margin-top:10px}
+.acc-head{width:100%;text-align:left;background:none;border:none;padding:17px 22px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:var(--sans);font-size:14.4px;font-weight:600;color:var(--ink)}
+.acc-head:hover{background:var(--paper-2)}
+.acc-head .chev{transition:transform .25s ease;color:var(--slate);font-size:12px}
+.acc.open .acc-head .chev{transform:rotate(180deg)}
+.acc-body{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.acc.open .acc-body{max-height:1400px}
+.acc-inner{padding:2px 22px 22px;font-size:14.2px;color:#39424F}
+.acc-inner ul{margin:9px 0 0 0;padding-left:18px}
+.acc-inner li{margin-bottom:7px}
+.acc-inner li::marker{color:var(--copper)}
+
+/* ---------- Footer ---------- */
+footer{background:var(--ink);color:#9AA3AE;padding:56px 0 34px;font-size:13px}
+footer h4{color:#FBF8F2;font-family:var(--sans);font-size:12px;letter-spacing:.11em;text-transform:uppercase;margin-bottom:13px;font-weight:650}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:34px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.10)}
+.foot-grid p{color:#9AA3AE;font-size:13px;line-height:1.7}
+.foot-grid a{color:#C9C2B6;text-decoration:none;display:block;font-size:13px;margin-bottom:7px}
+.foot-grid a:hover{color:var(--gold)}
+.foot-bottom{padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12px;color:#6E7885}
+
+/* ---------- Reveal ---------- */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+
+/* ---------- Responsive ---------- */
+@media(max-width:1000px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:1fr}
+  .g-2-1,.g-1-2,.sim-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+  .g2{grid-template-columns:1fr}
+  .g4{grid-template-columns:1fr}
+  section{padding:60px 0}
+  .nav-links{display:none}
+  .cover-stats{grid-template-columns:repeat(2,1fr)}
+  .beat{grid-template-columns:1fr;gap:8px}
+  .foot-grid{grid-template-columns:1fr}
+  .wrap,.nav-in,.cover-in{padding-left:18px;padding-right:18px}
+}
+
+/* viewer overrides */
+:root{color-scheme:light}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:260;background:var(--paper)}
+.nav{top:env(safe-area-inset-top,0px)}
+#progress{top:env(safe-area-inset-top,0px)}
+.wrap{padding-left:max(28px,env(safe-area-inset-left,0px));padding-right:max(28px,env(safe-area-inset-right,0px))}
+.nav-in{padding-left:max(28px,env(safe-area-inset-left,0px));padding-right:max(28px,env(safe-area-inset-right,0px))}
+.rv{opacity:1;transform:translateY(14px)}
+.rv.in{transform:none}
+@media(max-width:760px){
+  .wrap,.nav-in{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+}
+</style>
+
+
+<div id="progress"></div>
+
+<!-- ============================ NAV ============================ -->
+<nav class="nav">
+  <div class="nav-in">
+    <div class="brand">
+      <div class="brand-mark">HM</div>
+      <div class="brand-txt">Content Strategy<span>Hrithik Mehlawat × Analyst Club</span></div>
+    </div>
+    <div class="nav-links" id="navlinks">
+      <a href="#summary">Summary</a>
+      <a href="#audit">Channel Audit</a>
+      <a href="#position">Positioning</a>
+      <a href="#system">Operating System</a>
+      <a href="#calendar">Calendar</a>
+      <a href="#youtube">YouTube</a>
+      <a href="#shortform">Short-Form</a>
+      <a href="#linkedin">LinkedIn</a>
+      <a href="#analytics">Analytics</a>
+      <a href="#roadmap">Roadmap</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================ COVER ============================ -->
+<header class="cover">
+  <div class="cover-in">
+    <div class="eyebrow">Two-Week Content Strategy · 23 Nov – 6 Dec 2026</div>
+    <h1>From <em>reach</em> to <em>revenue</em>:<br>a content operating system for Analyst Club</h1>
+    <p class="sub">
+      A channel-by-channel audit of Hrithik Mehlawat's YouTube, Instagram and LinkedIn — followed by a
+      two-week publishing calendar, finished scripts, and an analytics framework that decides what gets made next.
+      Built on his real 2026 numbers: 324K YouTube subscribers, 173K Instagram followers, 43K LinkedIn,
+      47.8M lifetime views, ₹4,999 course.
+    </p>
+
+    <div class="cover-rule"></div>
+
+    <div class="cover-stats">
+      <div class="cstat"><b class="tnum" data-count="430000" data-suffix="">4,30,000</b><span>Impressions target / 14d</span></div>
+      <div class="cstat"><b class="tnum" data-count="900" data-suffix="">900</b><span>Webinar registrations</span></div>
+      <div class="cstat"><b class="tnum" data-count="135" data-suffix="">135</b><span>Course sales @ ₹4,999</span></div>
+      <div class="cstat"><b class="tnum" data-count="6.75" data-prefix="₹" data-suffix="L" data-dec="2">₹6.75L</b><span>Attributed revenue</span></div>
+    </div>
+
+    <div class="cover-meta">
+      <span class="chip">Scope · <b>3 channels, 14 days, 18 assets</b></span>
+      <span class="chip">Objectives · <b>Reach / Authority / Conversion</b></span>
+      <span class="chip">Model · <b>Funnel + RICE + retention analytics</b></span>
+      <span class="chip">Prepared by · <b>Saniya Rani</b></span>
+    </div>
+  </div>
+</header>
+
+<!-- ============================ SUMMARY ============================ -->
+<section id="summary">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">00 · Executive summary</div>
+      <h2>The brand has three audiences. It is only selling to one of them.</h2>
+      <p class="lede">
+        Hrithik's brand is genuinely rare — a Bain-trained analyst who can dissect a creator's business model as
+        fluently as he explains SQL. The problem is not the content. It is that the three channels behave like three
+        separate brands with three separate definitions of success, and only Instagram ever asks the audience for money.
+      </p>
+    </div>
+
+    <div class="grid g3 rv">
+      <div class="card accent-top">
+        <span class="card-idx">FINDING 01</span>
+        <h3>Reach and intent live on different posts</h3>
+        <p>The 8 Nov "0 to crores" post reached <b>135,288 people</b> and produced <b>18 comments</b>. The 13 Nov
+        "Comment LINK" post reached 15,504 and produced <b>248 comments</b> — a 13× higher intent rate from an 8× smaller audience. The biggest post in the feed is currently the least valuable one.</p>
+        <div class="meter"><i style="width:14%"></i></div>
+        <p class="small" style="margin-top:8px">1.2% comment-to-like ratio on the reach post vs 99.6% on the intent post</p>
+      </div>
+      <div class="card accent-teal">
+        <span class="card-idx">FINDING 02</span>
+        <h3>His best-ever post was a BA explainer</h3>
+        <p>The single highest-performing asset in the account's history is the June 2023 post <i>"As a Business Analyst at Bain, I'm often asked how to become a business analyst"</i> — <b>1.12M views, 33,530 likes, 355 comments</b>. BA career content has already proven it can go viral here. It simply hasn't been run since.</p>
+        <div class="meter teal"><i style="width:88%"></i></div>
+        <p class="small" style="margin-top:8px">BA content delivered 8× the reach of the best creator-economy post</p>
+      </div>
+      <div class="card accent-gold">
+        <span class="card-idx">FINDING 03</span>
+        <h3>324K subscribers, only 41K watching</h3>
+        <p>Average long-form views sit at roughly <b>12.7% of the subscriber base</b>; recent Shorts pull around 2.6K.
+        The audience is rented from search and browse, not owned. That is why the brand has reach but no compounding
+        return — and why every conversion asset needs its own CTA instead of assuming the subscriber list will convert.</p>
+        <div class="meter gold"><i style="width:13%"></i></div>
+        <p class="small" style="margin-top:8px">Subscriber-to-view delivery rate: 12.7% long-form · 0.8% Shorts</p>
+      </div>
+    </div>
+
+    <div class="callout teal rv" style="margin-top:26px">
+      <div class="lbl">The strategic thesis</div>
+      <p><b>Reach is not the goal — it is the fuel.</b> Today the creator-economy teardowns buy attention and the
+      BA-career content is expected to do the selling. That allocation fails, because attention arrives from a different
+      platform than intent does, and nobody asked for the handover.</p>
+      <p><b>The fix is one pipeline, not three channels:</b> every reach asset ends in a proof-of-work asset, every
+      proof asset ends in a live session, and every live session ends in a sale. In the next 14 days, publishing effort
+      moves from <b>85% reach on YouTube</b> to <b>50/30/20</b>, and on Instagram from <b>70% reach</b> to <b>40/30/30</b>.</p>
+    </div>
+
+    <div class="grid g4 rv" style="margin-top:26px">
+      <div class="kpi-tile"><div class="lab">Reach objective</div><div class="val tnum">+100K</div><div class="note">YouTube views per week across 2 long-form + 4 Shorts</div></div>
+      <div class="kpi-tile"><div class="lab">Authority objective</div><div class="val tnum">+1,000</div><div class="note">Qualified profile visits &amp; saves per week across 3 channels</div></div>
+      <div class="kpi-tile"><div class="lab">Conversion objective</div><div class="val tnum">450</div><div class="note">Webinar registrations per week (2 live sessions planned)</div></div>
+      <div class="kpi-tile"><div class="lab">Retention objective</div><div class="val tnum">≥45%</div><div class="note">Webinar show-rate — the metric that decides replay and referral</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ AUDIT ============================ -->
+<section id="audit">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">01 · Critical channel audit</div>
+      <h2>Three channels, three different jobs — none of them connected</h2>
+      <p class="lede">
+        Every number below is taken from live public channel data (Instagram post-level metrics, YouTube Studio
+        third-party trackers, LinkedIn profile activity). The analysis is deliberately blunt: where the channel is
+        leaking money, and what specifically to do about it inside a two-week window.
+      </p>
+    </div>
+
+    <!-- 1.1 Instagram -->
+    <div class="grid g-2-1 rv" style="margin-bottom:46px">
+      <div class="figure">
+        <img src="assets/fig1_reach_vs_intent.png" alt="Instagram reach versus intent bubble chart">
+        <div class="fig-cap"><span class="n">FIG. 01</span><span><b>Reach does not correlate with intent on Instagram.</b>
+        Bubble area = likes. Vertical axis = comments per 100 likes. The orange "Comment LINK" posts sit in the high-intent
+        zone off a small audience, while the 135K-view earnings post sits near zero intent — it reached 8× more people and
+        asked them for nothing. <b>Action:</b> put a live CTA on every reach asset, not just the DM posts.</span></div>
+      </div>
+      <div>
+        <div class="card accent-top" style="margin-bottom:18px">
+          <span class="card-idx">INSTAGRAM · @hrithikmehlawat</span>
+          <h3>172,952 followers · 946 following</h3>
+          <p class="small" style="margin-bottom:14px">Post-level performance, Nov 2026 sample</p>
+          <div style="font-size:12.5px;color:var(--slate);line-height:2.1">
+            <div style="display:flex;justify-content:space-between;border-bottom:1px solid var(--line-2);padding-bottom:6px">
+              <span>Earnings 0→Crores</span><b style="color:var(--ink)" class="tnum">135,288 views · 1,457 likes · 18 cmt</b></div>
+            <div style="display:flex;justify-content:space-between;border-bottom:1px solid var(--line-2);padding-bottom:6px">
+              <span>Roadmap 2027 webinar</span><b style="color:var(--ink)" class="tnum">15,504 views · 249 likes · 248 cmt</b></div>
+            <div style="display:flex;justify-content:space-between;border-bottom:1px solid var(--line-2);padding-bottom:6px">
+              <span>What 20's looked like</span><b style="color:var(--ink)" class="tnum">14,962 views · 154 likes · 6 cmt</b></div>
+            <div style="display:flex;justify-content:space-between;border-bottom:1px solid var(--line-2);padding-bottom:6px">
+              <span>Roadmap DM post</span><b style="color:var(--ink)" class="tnum">293 likes · 137 comments</b></div>
+            <div style="display:flex;justify-content:space-between;border-bottom:1px solid var(--line-2);padding-bottom:6px">
+              <span>Bain "How to become a BA"</span><b style="color:var(--ink)" class="tnum">1,119,096 views · 33,530 likes</b></div>
+          </div>
+        </div>
+        <div class="callout gold">
+          <div class="lbl">Diagnosis</div>
+          <p>Instagram is a <b>demand-capture channel</b>, not an awareness channel. The "Comment LINK" mechanic works —
+          248 comments on a 15K-view post is exceptional intent density. What's missing is <b>scale on the intent posts
+          and a CTA on the reach posts</b>. The 2023 Bain explainer proves this feed can carry BA content at 1M+ views;
+          that format hasn't been repeated in three years.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1.2 YouTube -->
+    <div class="grid g-1-2 rv" style="margin-bottom:46px">
+      <div>
+        <div class="callout teal">
+          <div class="lbl">Diagnosis</div>
+          <p>YouTube is a <b>discovery engine with a leaky middle</b>. Impressions → views (12.7% of subscribers) →
+          engaged → clicked. The "Analyse With Hrithik" teardowns are the strongest single format on the channel
+          (110K views, 4.4K likes, 174 comments on the Samay Raina breakdown) because they carry a number a viewer
+          can argue with. The BA-career videos underperform because they promise knowledge instead of a verdict.</p>
+          <p><b>Action:</b> keep the teardown format, but retitle every BA video as a <b>verdict</b> ("Most BAs plateau
+          at ₹15L. I decoded the ₹1Cr path"), and attach a pinned CTA to every single upload — including the Shorts.</p>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <span class="card-idx">CHANNEL FACTS</span>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;font-size:13px">
+            <div><b class="tnum" style="font-size:1.5rem;font-family:var(--serif)">324K</b><br><span class="small">Subscribers (Oct 2026)</span></div>
+            <div><b class="tnum" style="font-size:1.5rem;font-family:var(--serif)">47.8M</b><br><span class="small">Lifetime views</span></div>
+            <div><b class="tnum" style="font-size:1.5rem;font-family:var(--serif)">~1.1M</b><br><span class="small">Views / month growth</span></div>
+            <div><b class="tnum" style="font-size:1.5rem;font-family:var(--serif)">4.39%</b><br><span class="small">Like rate</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="figure">
+        <img src="assets/fig5_yt_delivery_gap.png" alt="YouTube subscriber base versus views delivered bar chart">
+        <div class="fig-cap"><span class="n">FIG. 02</span><span><b>The subscriber list is not a delivery mechanism.</b>
+        A 324K subscriber base returns ~41K views on a long-form upload and ~2.6K on a Short. Impressions come from
+        browse and search; subscribers are a vanity metric until they click. <b>Action:</b> build the CTA and the
+        live-session handoff into every upload rather than assuming the subscriber list converts.</span></div>
+      </div>
+    </div>
+
+    <!-- 1.3 LinkedIn + radar -->
+    <div class="grid g-2-1 rv" style="margin-bottom:46px">
+      <div class="figure">
+        <img src="assets/fig2_channel_radar.png" alt="Radar chart comparing channel roles across reach, intent, credibility, conversion, velocity">
+        <div class="fig-cap"><span class="n">FIG. 03</span><span><b>Each channel already has one job it is good at.</b>
+        YouTube wins reach and velocity, Instagram wins intent, LinkedIn wins credibility and intent. None of them is
+        asked to do the others' job. <b>Action:</b> assign one primary objective per channel and stop duplicating
+        the same video idea across all three.</span></div>
+      </div>
+      <div>
+        <div class="card accent-teal" style="margin-bottom:18px">
+          <span class="card-idx">LINKEDIN · 43,000 followers</span>
+          <h3>The most differentiated voice — and the least monetised</h3>
+          <p>Recent LinkedIn posts use a stark, fragmentary register — <i>"Shake hands. Exchange cards. Nothing real."</i>
+          · <i>"I left Bain. No team. No funding. No guarantee."</i> · <i>"Community compounds. Because this is mine."</i>
+          It reads like a founder essay, not a course pitch — which is exactly why it works, and exactly why it currently
+          sells nothing.</p>
+          <p class="small">Also notable: he personally reacts to students' work (attrition dashboards, Excel projects).
+          That behaviour is the strongest authority signal on the platform and is completely unsystematic.</p>
+        </div>
+        <div class="callout">
+          <div class="lbl">Diagnosis</div>
+          <p>LinkedIn followers are <b>the highest-value audience in the entire funnel</b> — practising analysts, product
+          leads, and career switchers with budget and intent. Posting volume is roughly 46 posts, and almost none of them
+          carry a link or an invitation. <b>Action:</b> treat LinkedIn as the credibility-to-conversion channel: two posts
+          a week, each ending with one plain invitation to the live session.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1.4 Analyst Club -->
+    <div class="card rv" style="margin-bottom:44px">
+      <div class="grid g-2-1" style="align-items:center">
+        <div>
+          <span class="card-idx">ANALYST CLUB · THE PRODUCT BEHIND THE BRAND</span>
+          <h3>₹4,999 (from ₹8,999) · 8 weeks · 4,000+ reviews at 4.6★ · 2,000+ students trained</h3>
+          <p>Included: on-demand video, live Q&amp;A with Hrithik, full Excel / SQL / Tableau tracks, industry projects,
+          50+ solved case studies and guesstimates, resume template, interview prep, and a community.
+          One-time payment, 7-day refund window.</p>
+          <p><b>The strategic gap:</b> the "50+ Solved Case Studies" library is a genuinely excellent <b>lead magnet</b>
+          and it is not being used as one. The audience is already asking for a "roadmap" via comment. Give them the
+          roadmap <em>as a gated asset</em> and the DM becomes a tracked, measurable funnel stage instead of manual work.</p>
+        </div>
+        <div>
+          <div class="callout gold">
+            <div class="lbl">Funnel instrumentation required</div>
+            <p>Right now "Comment LINK" is a manual DM operation. To scale it, it needs a destination with UTM tagging,
+            a unique code per post, and a landing page that captures one field only — email or phone — plus a source field.</p>
+            <p>Without that, every conversion number in this plan is a guess, and no optimisation is possible.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1.5 content mix chart -->
+    <div class="figure rv">
+      <img src="assets/fig4_content_mix.png" alt="Current versus recommended content mix by platform">
+      <div class="fig-cap"><span class="n">FIG. 04</span><span><b>The reallocation this plan asks for.</b>
+      Current mix is estimated from observed posting behaviour: YouTube is ~85% reach-led, Instagram ~70% reach-led,
+      LinkedIn ~85% authority with almost no conversion. The recommended mix moves 30–35 points of effort toward intent
+      and conversion, and adds a real CTA layer to LinkedIn for the first time.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ POSITIONING ============================ -->
+<section id="position">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">02 · Positioning &amp; content architecture</div>
+      <h2>One claim, three proofs, five pillars</h2>
+      <p class="lede">
+        The category has creators who teach code and analysts who teach frameworks. Nobody credibly does both. That
+        intersection is the entire business — it just has to be said the same way on all three channels.
+      </p>
+    </div>
+
+    <div class="grid g-1-2 rv" style="margin-bottom:44px">
+      <div class="card accent-top" style="background:linear-gradient(160deg,#fff,var(--copper-soft))">
+        <span class="card-idx">CORE POSITIONING</span>
+        <h3 style="font-size:1.5rem;line-height:1.25;margin:10px 0 14px">
+          "I analyse businesses the way Bain analyses companies —<br>and I teach you the exact frameworks I used."
+        </h3>
+        <p style="font-size:14.5px">
+          This makes the creator-economy teardowns <em>evidence for the course</em> rather than a separate content genre.
+          A viewer who sees a Samay Raina teardown should immediately understand that the same financial modelling,
+          funnel analysis and prioritisation taught in Analyst Club is what made the teardown possible.
+        </p>
+        <div style="margin-top:18px;display:flex;gap:8px;flex-wrap:wrap">
+          <span class="tag reach"><span class="dot"></span>Reach</span>
+          <span class="tag authority"><span class="dot"></span>Authority</span>
+          <span class="tag conversion"><span class="dot"></span>Conversion</span>
+        </div>
+      </div>
+      <div class="figure">
+        <img src="assets/fig6_competitive_map.png" alt="Competitive positioning map of Indian education creators">
+        <div class="fig-cap"><span class="n">FIG. 05</span><span><b>The whitespace is real and it is winnable.</b>
+          ThinkSchool owns business case studies but has no BA tooling depth. Codebasics owns technical analytics but not
+          business narrative. The BA-channel cohort is credible but small. Hrithik already sits closest to the upper-right —
+          the strategy below is about moving from "today" to "target" by making the BA depth visible in creator content
+          and the creator reach visible in BA content.</span></div>
+      </div>
+    </div>
+
+    <h3 class="rv" style="margin-bottom:18px">The five pillars — every asset gets exactly one</h3>
+    <div class="grid g3 rv" style="margin-bottom:44px">
+      <div class="card accent-top">
+        <span class="card-idx">PILLAR 01 · REACH</span>
+        <h3>Creator &amp; brand teardowns</h3>
+        <p style="font-size:14px">"Analyse With Hrithik" — reverse-engineering how a creator or startup actually makes money.
+        Proven format (110K views). Every teardown ends with the line: <i>"this is the exact framework we teach in Analyst Club."</i></p>
+        <p class="small">Cadence · 1 long-form + 2 Shorts / week</p>
+      </div>
+      <div class="card accent-teal">
+        <span class="card-idx">PILLAR 02 · AUTHORITY</span>
+        <h3>Case studies &amp; frameworks</h3>
+        <p style="font-size:14px">One company, one case, one framework — in the "Case in Point" style he already references.
+        This is the pillar that builds trust with hiring managers and makes the credentials land.</p>
+        <p class="small">Cadence · 1 carousel + 1 LongIn post / week</p>
+      </div>
+      <div class="card accent-gold">
+        <span class="card-idx">PILLAR 03 · CONVERSION</span>
+        <h3>Career ops &amp; live sessions</h3>
+        <p style="font-size:14px">Roadmap 2027, salary data, interview drills, and two live classes a week.
+        This is the only pillar that talks about the ₹4,999 product — and it is allowed to be explicit.</p>
+        <p class="small">Cadence · 2 live sessions + 3 CTA assets / week</p>
+      </div>
+      <div class="card accent-top">
+        <span class="card-idx">PILLAR 04 · PROOF</span>
+        <h3>Student outcomes &amp; placements</h3>
+        <p style="font-size:14px">Named placements, real attrition dashboards, real résumés. Employer logos from the course page
+        (AmEx, Bain, BCG, EY, KPMG, McKinsey, PwC, Zomato, ZS) are assets that are currently under-used.</p>
+        <p class="small">Cadence · 1 asset / week, student-sourced</p>
+      </div>
+      <div class="card accent-teal">
+        <span class="card-idx">PILLAR 05 · REACH / BRAND</span>
+        <h3>Founder logs &amp; lifestyle</h3>
+        <p style="font-size:14px">Almaty, travel, "day in the life", earnings transparency. This pillar already works
+        (135K views on the earnings post) — it just needs a commercial ending so it stops being a dead end.</p>
+        <p class="small">Cadence · 1 asset / week + CTA overlay</p>
+      </div>
+      <div class="card accent-gold" style="background:linear-gradient(160deg,#fff,var(--gold-soft))">
+        <span class="card-idx">RULE</span>
+        <h3>One asset, one objective</h3>
+        <p style="font-size:14px">No post serves two masters. If it is built for views, it earns its reach by earning its
+        comment-and-share rate; if it is built for sales, it is allowed to be narrower and to ask directly. Mixing the two
+        is what produced a feed with 135K views and no revenue.</p>
+        <p class="small">Enforced in the calendar table below</p>
+      </div>
+    </div>
+
+    <div class="card rv">
+      <span class="card-idx">REPURPOSING MATRIX · THE EFFICIENCY UNLOCK</span>
+      <h3>One idea → five assets → one destination</h3>
+      <p style="margin-bottom:18px">He currently publishes ~6 pieces a week as separate ideas. The same effort, sequenced as one
+      long-form and five derivatives, produces more assets with less conceptual load — and each derivative is a fresh
+      entry point into the same topic for a different platform.</p>
+      <div class="tbl-scroll">
+        <table>
+          <thead><tr><th>Long-form anchor</th><th>YouTube Short</th><th>Instagram Reel</th><th>IG Carousel</th><th>LinkedIn post</th><th>CTA destination</th></tr></thead>
+          <tbody>
+            <tr><td class="title">Creator teardown (YT long)</td><td class="kpi">T+1 · the one number</td><td class="kpi">T+1 · 30s verdict</td><td class="kpi">T+3 · 5 frames of the model</td><td class="kpi">T+4 · the framework essay</td><td><span class="tag conversion">Roadmap PDF</span></td></tr>
+            <tr><td class="title">Case study (YT long)</td><td class="kpi">T+1 · the trap</td><td class="kpi">T+2 · before/after</td><td class="kpi">T+3 · the framework</td><td class="kpi">T+4 · professional POV</td><td><span class="tag conversion">Live class</span></td></tr>
+            <tr><td class="title">Live session (YT live)</td><td class="kpi">T+1 · best moment</td><td class="kpi">T+1 · 20s highlight</td><td class="kpi">T+2 · attendee Q&amp;A</td><td class="kpi">T+3 · what we learned</td><td><span class="tag conversion">Enrol now</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ OPERATING SYSTEM ============================ -->
+<section id="system">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">03 · The operating system</div>
+      <h2>How a piece of content actually becomes revenue</h2>
+      <p class="lede">
+        Five stages, each with an owner, an instrument and a pass mark. Content that cannot be traced to a stage is
+        content that cannot be improved — it is only opinion.
+      </p>
+    </div>
+
+    <div class="grid g-1-2 rv" style="margin-bottom:44px">
+      <div>
+        <div class="road">
+          <div class="road-item">
+            <div class="when">Stage 01 · Attention</div>
+            <h3>Reach</h3>
+            <p class="small">Impressions, views, reach, share rate. <b>Instrument:</b> YouTube Studio, Instagram Insights.
+            <b>Pass mark:</b> a Reel must beat 20K views (1.5× the 14.9K baseline) to graduate to a long-form.</p>
+          </div>
+          <div class="road-item">
+            <div class="when">Stage 02 · Signal</div>
+            <h3>Engagement</h3>
+            <p class="small">Saves, shares, watch-through ≥50%, substantive comments.
+            <b>Instrument:</b> platform analytics + comment tagging.
+            <b>Pass mark:</b> 5%+ share rate on IG, 50%+ view duration on YT.</p>
+          </div>
+          <div class="road-item">
+            <div class="when">Stage 03 · Intent</div>
+            <h3>Click / comment / DM</h3>
+            <p class="small">Link clicks, "Comment LINK" volume, DMs, landing-page sessions.
+            <b>Instrument:</b> UTM links, unique discount code per post, landing page.
+            <b>Pass mark:</b> 7%+ of engaged viewers convert to a registration.</p>
+          </div>
+          <div class="road-item">
+            <div class="when">Stage 04 · Attendance</div>
+            <h3>Show-rate</h3>
+            <p class="small">Live class join rate and 30-minute retention.
+            <b>Instrument:</b> platform live dashboard.
+            <b>Pass mark:</b> ≥45% show-rate — below this, the offer or the follow-up is broken, not the traffic.</p>
+          </div>
+          <div class="road-item">
+            <div class="when">Stage 05 · Revenue</div>
+            <h3>Enrolment</h3>
+            <p class="small">Course sales at ₹4,999, refunds, and revenue per 1,000 impressions.
+            <b>Instrument:</b> checkout source tracking.
+            <b>Pass mark:</b> 15% registration→sale, refund rate under 8%.</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="figure" style="margin-bottom:22px">
+          <img src="assets/fig3_funnel.png" alt="Two-week funnel model with targets and conversion rates">
+          <div class="fig-cap"><span class="n">FIG. 06</span><span><b>The 14-day model, with every assumption stated.</b>
+          430,000 impressions → 12,900 engaged (3.0%) → 900 registrations (7.0%) → 360 attendees (40% show-rate) →
+          135 sales (15% of registrations) = ₹6.75L. Each rate is benchmarked against the account's own observed behaviour
+          in §01, not industry folklore. Use the simulator below to re-run the model on your own numbers.</span></div>
+        </div>
+        <div class="callout teal">
+          <div class="lbl">Design principle</div>
+          <p>Each stage has a <b>pass mark</b>, and the pass mark decides the next action. That is the whole point of
+          running analytics on a personal brand: it converts "we should post more" into "this format graduates, this
+          format gets cut." Without a pass mark, there is no decision to make.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Simulator -->
+    <div class="sim rv">
+      <h3 style="margin-bottom:6px">Funnel simulator — re-run the model on your own numbers</h3>
+      <p style="color:#A9B4C2;font-size:13.5px;margin-bottom:26px;max-width:64ch">
+        Drag any input and every downstream figure recalculates. Use it to pressure-test the plan before committing,
+        and to set expectations with the team about what a 20% change in one stage is actually worth.
+      </p>
+      <div class="sim-grid">
+        <div>
+          <div class="slider-row">
+            <div class="lab"><span>Monthly impressions across YT + IG</span><b id="v-imp">860,000</b></div>
+            <input type="range" id="s-imp" min="100000" max="3000000" step="20000" value="860000">
+          </div>
+          <div class="slider-row">
+            <div class="lab"><span>Engagement rate (watched / saved / shared)</span><b id="v-eng">3.0%</b></div>
+            <input type="range" id="s-eng" min="10" max="80" step="1" value="30">
+          </div>
+          <div class="slider-row">
+            <div class="lab"><span>Engaged → registration rate</span><b id="v-reg">7.0%</b></div>
+            <input type="range" id="s-reg" min="10" max="300" step="1" value="70">
+          </div>
+          <div class="slider-row">
+            <div class="lab"><span>Webinar show-rate</span><b id="v-show">40%</b></div>
+            <input type="range" id="s-show" min="10" max="90" step="1" value="40">
+          </div>
+          <div class="slider-row">
+            <div class="lab"><span>Registration → sale</span><b id="v-sale">15%</b></div>
+            <input type="range" id="s-sale" min="2" max="40" step="1" value="15">
+          </div>
+          <div class="slider-row">
+            <div class="lab"><span>Course price</span><b id="v-price">₹4,999</b></div>
+            <input type="range" id="s-price" min="999" max="19999" step="500" value="4999">
+          </div>
+        </div>
+        <div>
+          <div class="sim-out">
+            <div class="sim-cell"><div class="lab">Impressions</div><div class="val tnum" id="o-imp">—</div></div>
+            <div class="sim-cell"><div class="lab">Engaged viewers</div><div class="val tnum" id="o-eng">—</div></div>
+            <div class="sim-cell"><div class="lab">Registrations</div><div class="val tnum" id="o-reg">—</div></div>
+            <div class="sim-cell"><div class="lab">Attendees</div><div class="val tnum" id="o-att">—</div></div>
+            <div class="sim-cell hero"><div class="lab">Course sales</div><div class="val tnum" id="o-sale">—</div></div>
+            <div class="sim-cell hero"><div class="lab">Attributed revenue</div><div class="val tnum" id="o-rev">—</div></div>
+          </div>
+          <div class="sim-note" id="sim-note"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CALENDAR ============================ -->
+<section id="calendar">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">04 · Two-week content calendar</div>
+      <h2>23 November – 6 December 2026 · 18 assets across 3 channels</h2>
+      <p class="lede">
+        Two long-form videos anchor the fortnight; everything else is derived from them or from live sessions. Filter the
+        table by platform or by objective to see the plan from a single lens — because a calendar that cannot be
+        filtered is just a list.
+      </p>
+    </div>
+
+    <div class="filters rv">
+      <span class="small" style="font-weight:600;color:var(--ink)">Filter:</span>
+      <button class="fbtn on" data-f="all">All assets</button>
+      <button class="fbtn" data-f="reach">Reach</button>
+      <button class="fbtn" data-f="authority">Authority</button>
+      <button class="fbtn" data-f="conversion">Conversion</button>
+      <span class="sep"></span>
+      <button class="fbtn" data-f="yt">YouTube</button>
+      <button class="fbtn" data-f="ig">Instagram</button>
+      <button class="fbtn" data-f="li">LinkedIn</button>
+    </div>
+
+    <div class="tbl-wrap rv">
+      <div class="tbl-scroll">
+        <table id="calendar-table">
+          <thead>
+            <tr>
+              <th>Date</th><th>Platform &amp; format</th><th>Topic &amp; title</th>
+              <th>Objective</th><th>Primary KPI</th><th>CTA &amp; destination</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- WEEK 1 -->
+            <tr data-obj="reach" data-plat="yt">
+              <td class="date">Mon 23 Nov<br><span style="color:var(--slate);font-weight:400">Week 1</span></td>
+              <td><span class="tag plat">YouTube</span><br><span class="small">Long-form · 12–14 min</span></td>
+              <td class="title">"Why Samay Raina Is a Genius — a Business Analyst Breakdown, Part 2"
+                <div class="small">New subject, same proven format. Focus on the ad-to-product revenue shift, not the memes.</div></td>
+              <td><span class="tag reach"><span class="dot"></span>Reach</span></td>
+              <td class="kpi">Views 48h<br>Target ≥60K</td>
+              <td>Pinned comment → "Comment <b>FRAMEWORK</b>" for the teardown template (new lead magnet)</td>
+            </tr>
+            <tr data-obj="reach" data-plat="ig">
+              <td class="date">Mon 23 Nov</td>
+              <td><span class="tag plat">Instagram</span><br><span class="small">Reel · 35–45 sec</span></td>
+              <td class="title">"The ₹4,000 rule" — how to price any product from one number
+                <div class="small">Cut-down of the teardown; hook is the number itself.</div></td>
+              <td><span class="tag reach"><span class="dot"></span>Reach</span></td>
+              <td class="kpi">Views<br>Target ≥25K</td>
+              <td>Link in bio → roadmap landing page (this post now carries a CTA, closing the 135K-view gap)</td>
+            </tr>
+            <tr data-obj="authority" data-plat="li">
+              <td class="date">Tue 24 Nov</td>
+              <td><span class="tag plat">LinkedIn</span><br><span class="small">Text post</span></td>
+              <td class="title">"The 4 questions I ask before saying yes to a case study"
+                <div class="small">Uses the established fragmentary register. Real Bain-style checklist, no product mention.</div></td>
+              <td><span class="tag authority"><span class="dot"></span>Authority</span></td>
+              <td class="kpi">Impressions + comments<br>Target 12K / 40 comments</td>
+              <td>Comment prompt: "Which question do you get asked most?" — no link, pure authority</td>
+            </tr>
+            <tr data-obj="authority" data-plat="yt">
+              <td class="date">Wed 25 Nov</td>
+              <td><span class="tag plat">YouTube</span><br><span class="small">Short · 50–60 sec</span></td>
+              <td class="title">"A case study in 60 seconds: what Zomato got wrong in 2015"
+                <div class="small">Built from the 50+ case study library — proves the library has value.</div></td>
+              <td><span class="tag authority"><span class="dot"></span>Authority</span></td>
+              <td class="kpi">View duration<br>Target ≥55%</td>
+              <td>End card → "Full library: link in description"</td>
+            </tr>
+            <tr data-obj="conversion" data-plat="ig">
+              <td class="date">Thu 26 Nov</td>
+              <td><span class="tag plat">Instagram</span><br><span class="small">Carousel · 8 slides</span></td>
+              <td class="title">"The Business Analyst Roadmap 2027 — 8 weeks, week by week"
+                <div class="small">Slide 8 = the registration. The single highest-intent asset in the plan.</div></td>
+              <td><span class="tag conversion"><span class="dot"></span>Conversion</span></td>
+              <td class="kpi">Saves + link clicks<br>Target 800 / 300</td>
+              <td>Slide 8 + caption → live class registration (unique code <b>ROADMAP27</b>)</td>
+            </tr>
+            <tr data-obj="reach" data-plat="ig">
+              <td class="date">Fri 27 Nov</td>
+              <td><span class="tag plat">Instagram</span><br><span class="small">Reel · 30 sec</span></td>
+              <td class="title">"Day in the life of a BA who runs a 320K channel"
+                <div class="small">Founder-log format, but reframed around the analytical work, not the travel.</div></td>
+              <td><span class="tag reach"><span class="dot"></span>Reach</span></td>
+              <td class="kpi">Shares<br>Target ≥5%</td>
+              <td>Link in bio → roadmap landing page</td>
+            </tr>
+            <tr data-obj="conversion" data-plat="ig">
+              <td class="date">Sat 28 Nov</td>
+              <td><span class="tag plat">Instagram</span><br><span class="small">Reel · 40 sec</span></td>
+              <td class="title">"Rhea's story: tier-3 college → analyst at a product company"
+                <div class="small">Student proof with a name, a photo, a number. Reels with faces convert.</div></td>
+              <td><span class="tag conversion"><span class="dot"></span>Conversion</span></td>
+              <td class="kpi">Link clicks<br>Target 200</td>
+              <td>"Want her roadmap? Comment LINK" — code <b>PROOF27</b></td>
+            </tr>
+            <tr data-obj="conversion" data-plat="ig">
+              <td class="date">Sun 29 Nov</td>
+              <td><span class="tag plat">Instagram</span><br><span class="small">Stories ×4 + poll</span></td>
+              <td class="title">"Live class tomorrow: AI as a Business Analyst in 2026"
+                <div class="small">Poll sticker: "Would you use AI in your BA interview? Yes / No / Depends"</div></td>
+              <td><span class="tag conversion"><span class="dot"></span>Conversion</span></td>
+              <td class="kpi">Story link taps<br>Target 400</td>
+              <td>Countdown sticker → registration link</td>
+            </tr>
+
+            <!-- WEEK 2 -->
+            <tr data-obj="conversion" data-plat="yt">
+              <td class="date">Mon 30 Nov<br><span style="color:var(--slate);font-weight:400">Week 2</span></td>
+              <td><span class="tag plat">YouTube</span><br><span class="small">Live · 60 min</span></td>
+              <td class="title">"Live: Business Analyst Roadmap 2027 — the full 8-week system"
+                <div class="small">The fortnight's conversion anchor. Everything from Week 1 points here.</div></td>
+              <td><span class="tag conversion"><span class="dot"></span>Conversion</span></td>
+              <td class="kpi">Registrations + show-rate<br>Target 450 / ≥45%</td>
+              <td>On-screen code <b>LIVE30</b>; replay auto-sent to all registrants</td>
+            </tr>
+            <tr data-obj="reach" data-plat="ig">
+              <td class="date">Mon 30 Nov</td>
+              <td><span class="tag plat">Instagram</span><br><span class="small">Reel · 35 sec</span></td>
+              <td class="title">"5 numbers I analysed to crack a consulting case in 2026"
+                <div class="small">Hot take: consulting is now a data problem, not a personality problem.</div></td>
+              <td><span class="tag reach"><span class="dot"></span>Reach</span></td>
+              <td class="kpi">Views + shares<br>Target 30K / ≥5%</td>
+              <td>Link in bio → roadmap landing page</td>
+            </tr>
+            <tr data-obj="reach" data-plat="yt">
+              <td class="date">Tue 1 Dec</td>
+              <td><span class="tag plat">YouTube</span><br><span class="short">Short · 55 sec</span><br><span class="small">Clip from the live</span></td>
+              <td class="title">"The question that killed my first consulting interview"
+                <div class="small">Best moment from the live session — the format that has historically underperformed.</div></td>
+              <td><span class="tag reach"><span class="dot"></span>Reach</span></td>
+              <td class="kpi">Views<br>Target ≥15K</td>
+              <td>Description → roadmap landing page</td>
+            </tr>
+            <tr data-obj="authority" data-plat="li">
+              <td class="date">Wed 2 Dec</td>
+              <td><span class="tag plat">LinkedIn</span><br><span class="small">Text post</span></td>
+              <td class="title">"What Bain never taught me about building a product"
+                <div class="small">Founder essay register. The RICE/MoSCoW reframe of consulting rigour as product thinking.</div></td>
+              <td><span class="tag authority"><span class="dot"></span>Authority</span></td>
+              <td class="kpi">Impressions + profile visits<br>Target 15K / 300</td>
+              <td>Comment "FRAMEWORK" for the RICE template — first comment-to-DM mechanic on LinkedIn</td>
+            </tr>
+            <tr data-obj="authority" data-plat="ig">
+              <td class="date">Thu 3 Dec</td>
+              <td><span class="tag plat">Instagram</span><br><span class="small">Carousel · 6 slides</span></td>
+              <td class="title">"How I price a live class: funnel, show-rate, close rate"
+                <div class="small">The meta-content play — teaches the exact model in §03 while using it.</div></td>
+              <td><span class="tag authority"><span class="dot"></span>Authority</span></td>
+              <td class="kpi">Saves<br>Target 900</td>
+              <td>Slide 6 → "Join the next live class" (code <b>FUNNEL30</b>)</td>
+            </tr>
+            <tr data-obj="conversion" data-plat="ig">
+              <td class="date">Fri 4 Dec</td>
+              <td><span class="tag plat">Instagram</span><br><span class="small">Reel · 45 sec</span></td>
+              <td class="title">"Live Audit: I reviewed 20 follower résumés — 3 were immediately shortlisted"
+                <div class="small">Comment-driven format. Uses real submissions; permission taken in DM first.</div></td>
+              <td><span class="tag conversion"><span class="dot"></span>Conversion</span></td>
+              <td class="kpi">Comments + link clicks<br>Target 300 / 250</td>
+              <td>"Comment AUDIT to submit yours" → roadmap landing page</td>
+            </tr>
+            <tr data-obj="reach" data-plat="yt">
+              <td class="date">Sat 5 Dec</td>
+              <td><span class="tag plat">YouTube</span><br><span class="small">Short · 45 sec</span></td>
+              <td class="title">"Creator economy math: where a ₹1Cr creator's money actually comes from"
+                <div class="small">Sponsorships vs courses vs products — the analyst take that no other creator gives.</div></td>
+              <td><span class="tag reach"><span class="dot"></span>Reach</span></td>
+              <td class="kpi">Views + shares<br>Target 20K / ≥5%</td>
+              <td>Description → roadmap landing page</td>
+            </tr>
+            <tr data-obj="conversion" data-plat="yt">
+              <td class="date">Sun 6 Dec</td>
+              <td><span class="tag plat">YouTube</span><br><span class="small">Live · 45 min</span></td>
+              <td class="title">"Live AMA + case clinic: bring your interview case"
+                <div class="small">Second live. Higher intent, lower volume — this is where sales close.</div></td>
+              <td><span class="tag conversion"><span class="dot"></span>Conversion</span></td>
+              <td class="kpi">Registrations + sales<br>Target 300 / 40</td>
+              <td>On-screen code <b>CLINIC06</b>; 15-minute closing offer</td>
+            </tr>
+            <tr data-obj="authority" data-plat="li">
+              <td class="date">Sun 6 Dec</td>
+              <td><span class="tag plat">LinkedIn</span><br><span class="small">Text post</span></td>
+              <td class="title">"48 hours of the Roadmap 2027 live — here's what actually broke"
+                <div class="small">Post-event credibility post. Publishing after the live, not before.</div></td>
+              <td><span class="tag authority"><span class="dot"></span>Authority</span></td>
+              <td class="kpi">Impressions + comments<br>Target 12K / 35</td>
+              <td>Comment "NEXT" for the next live date — evergreen conversion on LinkedIn</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="grid g3 rv" style="margin-top:26px">
+      <div class="kpi-tile"><div class="lab">Reach assets</div><div class="val tnum">8</div><div class="note">53% of assets. Baseline view target 30K per Reel, 60K per long-form.</div></div>
+      <div class="kpi-tile"><div class="lab">Authority assets</div><div class="val tnum">5</div><div class="note">33% of assets. Baseline save target 800, comment target 35.</div></div>
+      <div class="kpi-tile"><div class="lab">Conversion assets</div><div class="val tnum">5</div><div class="note">27% of assets. Baseline registration target 450, sales target 40.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ YOUTUBE ============================ -->
+<section id="youtube">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">05 · YouTube long-form</div>
+      <h2>Two videos that earn the fortnight</h2>
+      <p class="lede">
+        One is built to bring the audience in. One is built to convert the audience already there. Both are titled as
+        verdicts, not topics, because a verdict is arguable and a topic is not.
+      </p>
+    </div>
+
+    <div class="grid g2 rv" style="margin-bottom:40px">
+      <div class="card accent-top">
+        <span class="card-idx">VIDEO 01 · REACH ANCHOR</span>
+        <h3>How Samay Raina Built a ₹12Cr Business — a Business Analyst Breakdown</h3>
+        <div style="font-size:13px;line-height:1.75;color:var(--slate);margin:14px 0">
+          <div style="margin-bottom:12px"><b style="color:var(--ink);font-size:11px;letter-spacing:.09em;text-transform:uppercase">Opening hook (0:00–0:25)</b><br>
+          "Raj Shamani came to Mumbai with ₹70,000 in 2021. Two years later he was earning ₹12 crore a year. I want to show you the part nobody posts — the <i>business model</i>, not the lifestyle. Because the business model is something you can learn, and it happens to be my entire job."</div>
+          <div style="margin-bottom:12px"><b style="color:var(--ink);font-size:11px;letter-spacing:.09em;text-transform:uppercase">Thumbnail concept</b><br>
+          Split composition: subject on the right third against a dark studio background; left two-thirds filled with a hand-drawn revenue waterfall in copper and teal. Text: <b>"₹12Cr — DECODED"</b> in a bold sans, 4 words maximum. Face must be visible and mid-expression, not smiling at camera. No arrows pointing at the face.</div>
+          <div style="margin-bottom:12px"><b style="color:var(--ink);font-size:11px;letter-spacing:.09em;text-transform:uppercase">Target audience</b><br>
+          Primary: 20–30 aspiring creators and analysts watching business content (the 173K Instagram cohort overlaps heavily).
+          Secondary: working analysts studying case-study structure for interviews.</div>
+          <div><b style="color:var(--ink);font-size:11px;letter-spacing:.09em;text-transform:uppercase">Objective &amp; success metric</b><br>
+          Reach. Success = ≥60K views in 48h, ≥5% share rate, and ≥40 substantive comments. Pinned comment carries the
+          teardown template as the bridge to the live session.</div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <span class="tag reach"><span class="dot"></span>Reach</span>
+          <span class="tag plat">12–14 min</span>
+          <span class="tag plat">Publish Mon 23 Nov, 11:00</span>
+        </div>
+      </div>
+
+      <div class="card accent-gold">
+        <span class="card-idx">VIDEO 02 · CONVERSION ANCHOR</span>
+        <h3>Most Business Analysts Plateau at ₹15L. I Decoded the ₹1Cr Path.</h3>
+        <div style="font-size:13px;line-height:1.75;color:var(--slate);margin:14px 0">
+          <div style="margin-bottom:12px"><b style="color:var(--ink);font-size:11px;letter-spacing:.09em;text-transform:uppercase">Opening hook (0:00–0:25)</b><br>
+          "I have coached analysts through every step of this — and I will tell you the mistake that keeps 90% of them at
+          ₹15 lakh. It is not skills. It is that they treat the job as a role instead of a portfolio. Let me show you the
+          exact structure I used to make the jump."</div>
+          <div style="margin-bottom:12px"><b style="color:var(--ink);font-size:11px;letter-spacing:.09em;text-transform:uppercase">Thumbnail concept</b><br>
+          A single ascending line from ₹15L to ₹1Cr on a warm ivory field, the final segment in copper. Text: <b>"₹15L → ₹1Cr"</b> with a small "BA" tag. No face needed here — this is a data thumbnail, and a data thumbnail will outperform a face thumbnail on a business-intent video.</div>
+          <div style="margin-bottom:12px"><b style="color:var(--ink);font-size:11px;letter-spacing:.09em;text-transform:uppercase">Target audience</b><br>
+          Practising BAs aged 24–32 earning ₹12–18L, plus final-year undergraduates and career switchers. The most
+          commercially valuable audience in the entire funnel.</div>
+          <div><b style="color:var(--ink);font-size:11px;letter-spacing:.09em;text-transform:uppercase">Objective &amp; success metric</b><br>
+          Conversion + authority. Success = 450 webinar registrations, ≥45% show-rate, ≥40 sales at ₹4,999, and comment
+          density ≥30 per 1,000 views (the tell that the audience is a buyer, not a viewer).</div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <span class="tag conversion"><span class="dot"></span>Conversion</span>
+          <span class="tag plat">14–16 min</span>
+          <span class="tag plat">Publish Sun 29 Nov, 18:00</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="figure rv">
+      <img src="assets/fig7_video_scoring.png" alt="Bar chart scoring the two long-form videos against channel baselines">
+      <div class="fig-cap"><span class="n">FIG. 07</span><span><b>Both videos are scored against the delivery gap.</b>
+      A 60K-view video on a 324K subscriber base is an 18.5% delivery rate — roughly 45% above the 12.7% long-form average.
+      Anything below 41K should be treated as a packaging failure (title or thumbnail), not a content failure, and should be
+      re-thumbnailed within 72 hours before it is re-edited.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ SHORT FORM ============================ -->
+<section id="shortform">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">06 · Short-form scripts</div>
+      <h2>Two complete scripts, shot-ready</h2>
+      <p class="lede">
+        Written to be read aloud in under 40 seconds, with the visual plan and the caption specified. Each script carries
+        a single job: one stops the scroll, one earns the click.
+      </p>
+    </div>
+
+    <div class="grid g2 rv" style="margin-bottom:36px">
+      <!-- Script 1 -->
+      <div class="script">
+        <div class="s-head">
+          <div>
+            <h3>Script 01 — "₹70,000 to ₹12 crore"</h3>
+            <div class="meta">YOUTUBE SHORT · INSTAGRAM REEL · 42 SEC · TUE 24 NOV</div>
+          </div>
+          <button class="copy-btn" data-copy="script1">Copy script</button>
+        </div>
+        <div id="script1" style="display:none">
+Raj Shamani came to Mumbai with seventy thousand rupees in 2021.
+Two years later, he was earning twelve crore a year.
+
+Now here is the thing nobody tells you.
+He did not get lucky. He built a system — and the system has three parts.
+
+Part one: an audience he owns, not one he rents.
+Part two: a product that sells while he sleeps.
+Part three: a price that goes up every quarter.
+
+Most people build only part one.
+That is why most creators are exhausted, and broke.
+
+I have spent four years breaking down exactly this — in Bain's frameworks,
+on my channel — and right now I am running the full Business Analyst
+Roadmap 2027 live session.
+
+If you want the teardown, comment FRAMEWORK and I will send it to you.
+</div>
+        <div class="beat">
+          <div class="t">0:00–0:04<br>HOOK</div>
+          <div>
+            <span class="lbl">On camera</span>
+            <div class="spk">"Raj Shamani came to Mumbai with <em>seventy thousand rupees</em>. Two years later — <em>twelve crore</em> a year."</div>
+            <div class="vis">Tight framing, slight push-in. Number graphic on screen at "twelve crore". No music intro.</div>
+          </div>
+        </div>
+        <div class="beat">
+          <div class="t">0:04–0:10<br>PATTERN INTERRUPT</div>
+          <div>
+            <span class="lbl">On camera</span>
+            <div class="spk">"Now here is the thing <em>nobody tells you</em>. He did not get lucky. He built a system."</div>
+            <div class="vis">Cut to B-roll: whiteboard with three blank boxes. Whiteboard = "framework" cue for the algorithm.</div>
+          </div>
+        </div>
+        <div class="beat">
+          <div class="t">0:10–0:24<br>MAIN</div>
+          <div>
+            <span class="lbl">On camera</span>
+            <div class="spk">"Part one: an audience he <em>owns</em>, not one he rents. Part two: a product that sells while he sleeps. Part three: a price that goes up every quarter. Most people build only part one. That is why most creators are exhausted, and broke."</div>
+            <div class="vis">One numbered line appears per beat. Keep the graphic identical across all three so it is recognisable in the feed.</div>
+          </div>
+        </div>
+        <div class="beat">
+          <div class="t">0:24–0:35<br>BRIDGE</div>
+          <div>
+            <span class="lbl">On camera</span>
+            <div class="spk">"I have spent four years breaking down exactly this — in Bain's frameworks, on my channel — and right now I am running the full Business Analyst Roadmap 2027 live session."</div>
+            <div class="vis">Show the channel name and a subtle date card. The creator-to-course bridge is stated once, plainly, without apologising.</div>
+          </div>
+        </div>
+        <div class="beat">
+          <div class="t">0:35–0:42<br>CTA</div>
+          <div>
+            <span class="lbl">On camera</span>
+            <div class="spk">"If you want the teardown, comment <em>FRAMEWORK</em> and I will send it to you."</div>
+            <div class="vis">Single on-screen word: <b>FRAMEWORK</b>. Comment volume is the pass mark for this asset.</div>
+          </div>
+        </div>
+        <div style="margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.10);font-size:12.5px;color:#93A0B0;line-height:1.7">
+          <b style="color:#DCE3EC">Caption:</b> He built a system with three parts. Most creators build one. Here is the third →<br>
+          <b style="color:#DCE3EC">Hashtags:</b> #businessanalyst #creatoreconomy #analystclub #casestudy #careerindia
+        </div>
+      </div>
+
+      <!-- Script 2 -->
+      <div class="script">
+        <div class="s-head">
+          <div>
+            <h3>Script 02 — "Your résumé is losing you the job"</h3>
+            <div class="meta">INSTAGRAM REEL · 38 SEC · FRI 4 DEC</div>
+          </div>
+          <button class="copy-btn" data-copy="script2">Copy script</button>
+        </div>
+        <div id="script2" style="display:none">
+I reviewed twenty résumés this week.
+Three of them were immediately shortlisted.
+Here is the difference.
+
+Every single one of them started with the same line:
+"Results-driven professional with a passion for analytics."
+
+That sentence tells me nothing.
+
+The three that got shortlisted opened with a number.
+"Reduced reporting cycle from two weeks to two minutes."
+"Mapped funnel for 50,000 users across three channels."
+"Cut inventory write-offs by eighteen percent."
+
+Here is what nobody tells you.
+A hiring manager reads roughly seven seconds of your first line.
+If there is no number in it, they have already decided.
+
+And before you rewrite anything — comment AUDIT.
+I am picking five of your résumés to review on a live clinic this Sunday.
+</div>
+        <div class="beat">
+          <div class="t">0:00–0:03<br>HOOK</div>
+          <div>
+            <span class="lbl">On camera</span>
+            <div class="spk">"I reviewed twenty résumés. <em>Three</em> of them were immediately shortlisted. Here is the difference."</div>
+            <div class="vis">Show the three shortlisted résumés on screen, blurred, with a red tick on each. Immediate visual proof.</div>
+          </div>
+        </div>
+        <div class="beat">
+          <div class="t">0:03–0:11<br>PROBLEM</div>
+          <div>
+            <span class="lbl">On camera</span>
+            <div class="spk">"Every single one of them started the same way. <em>'Results-driven professional with a passion for analytics.'</em> That sentence tells me nothing."</div>
+            <div class="vis">Red cross over the generic opening line. Keep the on-screen text large and cut it in half for rhythm.</div>
+          </div>
+        </div>
+        <div class="beat">
+          <div class="t">0:11–0:24<br>VALUE</div>
+          <div>
+            <span class="lbl">On camera</span>
+            <div class="spk">"The three that got shortlisted opened with a number. <em>Reduced reporting cycle from two weeks to two minutes.</em> <em>Mapped funnel for fifty thousand users.</em> <em>Cut write-offs by eighteen percent.</em>"</div>
+            <div class="vis">Each metric types on screen in copper. This is the part people save — spend 2 extra seconds here.</div>
+          </div>
+        </div>
+        <div class="beat">
+          <div class="t">0:24–0:31<br>INSIGHT</div>
+          <div>
+            <span class="lbl">On camera</span>
+            <div class="spk">"A hiring manager reads <em>seven seconds</em> of your first line. If there is no number in it, they have already decided."</div>
+            <div class="vis">Timer graphic counting 7 seconds. Slow the delivery slightly — this line is the thesis.</div>
+          </div>
+        </div>
+        <div class="beat">
+          <div class="t">0:31–0:38<br>CTA</div>
+          <div>
+            <span class="lbl">On camera</span>
+            <div class="spk">"Comment <em>AUDIT</em>. I am picking five of your résumés to review on a live clinic this Sunday."</div>
+            <div class="vis">On-screen: <b>AUDIT</b> + Sunday's live date. Scarcity must be real and specific.</div>
+          </div>
+        </div>
+        <div style="margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.10);font-size:12.5px;color:#93A0B0;line-height:1.7">
+          <b style="color:#DCE3EC">Caption:</b> Seven seconds decides your first impression. Here is the line that changed 3 out of 20 →<br>
+          <b style="color:#DCE3EC">Hashtags:</b> #businessanalyst #resume #analystclub #jobsearch #careertips
+        </div>
+      </div>
+    </div>
+
+    <div class="grid g3 rv">
+      <div class="callout">
+        <div class="lbl">Why these two formats</div>
+        <p>Script 01 is a <b>teardown</b> — the format that already pulls 110K views. Script 02 is a <b>live audit</b> — the
+        format that pulls the highest comment volume, because it asks the audience to submit themselves. Together they
+        cover the top of the funnel and the middle of it.</p>
+      </div>
+      <div class="callout teal">
+        <div class="lbl">Hook discipline</div>
+        <p>Both hooks contain a <b>specific number inside the first three seconds</b> — 70,000 / 12 crore and 20 / 3.
+        Numbers are the only thing that reliably stops a thumb, and they double as the proof that the account is
+        analytical rather than motivational.</p>
+      </div>
+      <div class="callout gold">
+        <div class="lbl">One CTA per asset</div>
+        <p>Never "like, share, subscribe and comment LINK" in the same asset. Each script asks for exactly one action.
+        Two competing CTAs split the intent, and a split CTA trains the audience to ignore CTAs entirely.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ LINKEDIN ============================ -->
+<section id="linkedin">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">07 · LinkedIn</div>
+      <h2>One post that establishes credibility and personality</h2>
+      <p class="lede">
+        Written in the register that already works on his profile — short, declarative, no adjective inflation — and
+        ending in a single invitation rather than a product pitch. Published Tuesday 24 November, 9:00 AM.
+      </p>
+    </div>
+
+    <div class="grid g-1-2 rv">
+      <div class="post-mock">
+        <div class="post-head">
+          <div class="avatar">HM</div>
+          <div>
+            <div class="who">Hrithik Mehlawat</div>
+            <div class="where">Founder @ Analyst Club · Business Analyst, ex-Bain &amp; Company · 324K on YouTube</div>
+          </div>
+        </div>
+        <div class="post-body" id="post-text">
+A year ago I left Bain.
+No team. No funding. No guarantee. No plan.
+
+Some days it felt like quitting.
+
+Here's what nobody tells you about leaving a top consulting firm to build something of your own.
+
+The first year is not about money.
+It is about learning whether you can build a system without someone else's logo behind you.
+
+Mine was not a smooth curve. It was a series of small, unglamorous decisions — a post that flopped, a student who did not get placed, a live class with four people in it.
+
+What I did learn:
+Community compounds. Because this is mine. Built from scratch. Built with purpose.
+
+And the part nobody warns you about:
+You will do the work of a much bigger team for a long time.
+That is not failure. That is the tax on being early.
+
+If you are standing at the same crossroads — leaving a good job to build something of your own — I am running a free live session on the Business Analyst Roadmap 2027 this Sunday.
+
+Comment "ROADMAP" and I will send you the invitation.
+No pitch. Just the system I used.
+
+What is the crossroads you are standing at? I would genuinely like to know.
+</div>
+        <div class="post-tags">#BusinessAnalysis #FounderJourney #AnalystClub #BainAndCompany #CareerSwitch</div>
+        <div class="post-stats">
+          <span><b>~1,100</b> characters</span><span><b>6</b> short paragraphs before the link</span>
+          <span>Target <b>12K</b> impressions · <b>40</b> comments</span>
+        </div>
+        <div style="padding:14px 22px;border-top:1px solid var(--line-2);display:flex;gap:8px;flex-wrap:wrap">
+          <button class="copy-btn light" data-copy="post">Copy post text</button>
+          <span class="small" style="align-self:center;margin-left:auto">Comment first 90 min · reply to every comment within 4h</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="card accent-teal" style="margin-bottom:18px">
+          <span class="card-idx">WHY THIS POST WORKS</span>
+          <ul style="font-size:14px;padding-left:18px;color:#39424F;line-height:1.8">
+            <li><b>It matches his existing voice</b> — the fragmentary register is already his most distinctive asset on LinkedIn, and this post extends it rather than introducing a new persona.</li>
+            <li><b>It converts vulnerability into credibility</b> — "a live class with four people in it" is more persuasive to an aspiring analyst than any list of credentials.</li>
+            <li><b>It softens the hard sell</b> — "No pitch. Just the system I used" lowers the resistance of a buying audience that is used to being pitched to.</li>
+            <li><b>It asks for a low-effort action</b> — one word ("ROADMAP") is easier than filling a form, and it produces a countable, attributable signal.</li>
+            <li><b>It ends with a question, not a pitch</b> — comments drive distribution on LinkedIn, and the final line is designed to be answered by the exact audience the course serves.</li>
+          </ul>
+        </div>
+        <div class="callout gold">
+          <div class="lbl">Distribution note</div>
+          <p>Publish at <b>9:00 AM IST, Tuesday</b>. Reply to every comment inside the first 90 minutes, then again at
+          4:00 PM. On LinkedIn the second wave of distribution comes from comment velocity, not from the initial post.
+          Post the event write-up on <b>Sunday 6 December</b> — the same day as the live — so the proof and the invitation
+          are the same object.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ ANALYTICS ============================ -->
+<section id="analytics">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">08 · Performance tracking &amp; analytics</div>
+      <h2>What gets measured, and what the measurement changes</h2>
+      <p class="lede">
+        Three metric families, one dashboard, one weekly decision loop. The last part is the one that matters: a metric
+        that does not change a decision is a decoration.
+      </p>
+    </div>
+
+    <div class="grid g3 rv" style="margin-bottom:40px">
+      <div class="card accent-top">
+        <span class="card-idx">FAMILY A · REACH</span>
+        <h3>Did it reach beyond the subscriber list?</h3>
+        <p class="small" style="margin-bottom:12px">Measured per asset, per platform</p>
+        <ul style="font-size:13.4px;padding-left:17px;line-height:1.85;color:#39424F">
+          <li>Views / impressions, and <b>views ÷ subscribers</b> (delivery rate)</li>
+          <li>Share rate — the only true reach multiplier (target ≥5% IG, ≥3% YT)</li>
+          <li>Average view duration; 50%+ for long-form, 70%+ for Shorts</li>
+          <li>Impressions from browse/search vs from subscribers</li>
+        </ul>
+        <p class="small" style="margin-top:11px">Baselines to beat: 14,962 IG views, 41K YT long-form, 2.6K Shorts</p>
+      </div>
+      <div class="card accent-teal">
+        <span class="card-idx">FAMILY B · AUTHORITY</span>
+        <h3>Did it earn belief?</h3>
+        <p class="small" style="margin-bottom:12px">Measured per asset, per platform</p>
+        <ul style="font-size:13.4px;padding-left:17px;line-height:1.85;color:#39424F">
+          <li><b>Substantive comments ÷ total comments</b> — questions about frameworks, not "nice bro"</li>
+          <li>Saves and shares of the post itself (IG saves are the strongest ranking signal)</li>
+          <li>Profile visits and follower quality on LinkedIn</li>
+          <li>Branded search lift for "Analyst Club" / "Hrithik Mehlawat"</li>
+        </ul>
+        <p class="small" style="margin-top:11px">Baselines to beat: 248-comment intent posts, 40+ comments on LinkedIn</p>
+      </div>
+      <div class="card accent-gold">
+        <span class="card-idx">FAMILY C · CONVERSION</span>
+        <h3>Did it make money?</h3>
+        <p class="small" style="margin-bottom:12px">Measured per asset, per platform, per code</p>
+        <ul style="font-size:13.4px;padding-left:17px;line-height:1.85;color:#39424F">
+          <li>Registrations per asset, split by UTM source</li>
+          <li>Show-rate and 30-minute live retention</li>
+          <li>Registration → sale conversion (target 15%)</li>
+          <li><b>Revenue per 1,000 impressions</b> — the single metric that compares a Reel to a long-form fairly</li>
+          <li>Refund rate (keep under 8%)</li>
+        </ul>
+        <p class="small" style="margin-top:11px">Baseline to beat: ₹6.75L attributed over 14 days</p>
+      </div>
+    </div>
+
+    <!-- Dashboard -->
+    <div class="card rv" style="margin-bottom:38px">
+      <span class="card-idx">THE WEEKLY DASHBOARD — ONE ROW PER ASSET</span>
+      <h3 style="margin-bottom:6px">Keep it in one sheet. If it needs a spreadsheet of spreadsheets, nobody will fill it in.</h3>
+      <div class="tbl-scroll">
+        <table>
+          <thead>
+            <tr><th>Date</th><th>Asset</th><th>Plat.</th><th>Obj.</th><th>Views</th><th>Share %</th><th>Subst. comments</th><th>Link clicks</th><th>Regs</th><th>Sales</th><th>Rev / 1K impr.</th><th>Decision</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="date">23 Nov</td><td class="title">Samay Raina teardown Pt.2</td><td>YT</td><td><span class="tag reach"><span class="dot"></span>R</span></td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">grade 48h</td></tr>
+            <tr><td class="date">23 Nov</td><td class="title">"₹4,000 rule" Reel</td><td>IG</td><td><span class="tag reach"><span class="dot"></span>R</span></td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">grade 24h</td></tr>
+            <tr><td class="date">26 Nov</td><td class="title">Roadmap 2027 carousel</td><td>IG</td><td><span class="tag conversion"><span class="dot"></span>C</span></td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">grade 24h</td></tr>
+            <tr><td class="date">29 Nov</td><td class="title">₹15L → ₹1Cr (video 02)</td><td>YT</td><td><span class="tag conversion"><span class="dot"></span>C</span></td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">grade 72h</td></tr>
+            <tr><td class="date">30 Nov</td><td class="title">Live: Roadmap 2027</td><td>YT</td><td><span class="tag conversion"><span class="dot"></span>C</span></td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">show-rate</td></tr>
+            <tr><td class="date">06 Dec</td><td class="title">Live AMA + case clinic</td><td>YT</td><td><span class="tag conversion"><span class="dot"></span>C</span></td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">—</td><td class="kpi">show-rate</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small" style="margin-top:12px">Blank on purpose. Every row is filled 24 hours after publish (24h for Reels and Shorts, 48h for long-form, and after the session for live). Decision column is the only one that is compulsory.</p>
+    </div>
+
+    <!-- Decision rules -->
+    <h3 class="rv" style="margin-bottom:8px">The decision rules — what the data tells us to build next</h3>
+    <p class="lede rv" style="margin-bottom:22px">Run this every Monday morning, using the previous week's numbers. Each rule has a trigger, an action and an owner, so there is no argument about what to do with a result.</p>
+
+    <div class="grid g2 rv" style="margin-bottom:38px">
+      <div class="rule">
+        <div class="cond">TRIGGER · Views ≥ 50K but link clicks &lt; 100</div>
+        <div class="act"><b>Action:</b> the content works and the bridge does not. Re-cut the CTA, add an on-screen code and a
+        pinned comment, and re-upload the same asset with a new thumbnail only if the hook itself is fine. <b>Owner:</b> editor.
+        <b>Do not:</b> change the topic.</div>
+      </div>
+      <div class="rule">
+        <div class="cond">TRIGGER · Views &lt; 15K on a long-form, but the Shorts clip of it clears 15K</div>
+        <div class="act"><b>Action:</b> the subject is right and the packaging is wrong. Rebuild the long-form around the Short's
+        hook, re-title as a verdict, and re-publish. <b>Owner:</b> Hrithik. <b>Do not:</b> retire the topic.</div>
+      </div>
+      <div class="rule">
+        <div class="cond">TRIGGER · Shares ≥ 5% but saves &lt; 300</div>
+        <div class="act"><b>Action:</b> entertainment is working and authority is not. Publish the carousel version of the same
+        subject within 48 hours — carousels are the save engine. <b>Owner:</b> content lead.</div>
+      </div>
+      <div class="rule">
+        <div class="cond">TRIGGER · Show-rate &lt; 40% with registrations on target</div>
+        <div class="act"><b>Action:</b> traffic is fine, the offer or the follow-up is broken. Move the registration to
+        the end of the session, send a WhatsApp reminder 2 hours before, and add a 5-minute value block before any pitch.
+        <b>Owner:</b> ops.</div>
+      </div>
+      <div class="rule">
+        <div class="cond">TRIGGER · Registrations ≥ target but sales &lt; 60% of target</div>
+        <div class="act"><b>Action:</b> the live converts attention but not buyers. Tighten the closing 10 minutes, add the
+        ₹4,999 price on screen, show the placement logos, and name the refund window. <b>Owner:</b> Hrithik.</div>
+      </div>
+      <div class="rule">
+        <div class="cond">TRIGGER · One pillar delivers &gt; 60% of revenue</div>
+        <div class="act"><b>Action:</b> do not cut the other pillars — cut the <em>lowest-quality output</em> in them. Move the
+        freed capacity into the winning pillar, and keep one asset per other pillar alive as insurance against a
+        format fatigue event. <b>Owner:</b> strategy.</div>
+      </div>
+    </div>
+
+    <div class="grid g-2-1 rv">
+      <div class="card">
+        <span class="card-idx">INSTRUMENTATION — WHAT TO SET UP BEFORE DAY 1</span>
+        <h3>Six things, all of them free</h3>
+        <div class="tbl-scroll" style="margin-top:12px">
+          <table>
+            <thead><tr><th>Instrument</th><th>Set up</th><th>Answers</th></tr></thead>
+            <tbody>
+              <tr><td class="title">UTM links</td><td class="kpi">utm_source per platform, utm_campaign per pillar, utm_content per asset</td><td class="kpi">Which platform actually produces registrations</td></tr>
+              <tr><td class="title">Unique discount codes</td><td class="kpi">ROADMAP27 · PROOF27 · LIVE30 · CLINIC06</td><td class="kpi">Which asset closed the sale, not just the click</td></tr>
+              <tr><td class="title">Comment-to-DM automation</td><td class="kpi">Keyword → auto-reply with the asset + UTM link</td><td class="kpi">Whether the "Comment LINK" mechanic still converts at scale</td></tr>
+              <tr><td class="title">One-page landing page</td><td class="kpi">One field, one CTA, source captured</td><td class="kpi">Where registrations drop off</td></tr>
+              <tr><td class="title">YouTube Studio + IG Insights</td><td class="kpi">Retention graph, share rate, reach vs followers</td><td class="kpi">Whether reach is compounding or rented</td></tr>
+              <tr><td class="title">Checkout source field</td><td class="kpi">Attribution at purchase</td><td class="kpi">Revenue per 1,000 impressions, per asset</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div>
+        <div class="callout teal" style="margin-bottom:18px">
+          <div class="lbl">Reporting rhythm</div>
+          <p><b>Daily (5 min):</b> comment counts and DM volume only. Nothing else is actionable in under 24 hours.</p>
+          <p><b>Every Monday (30 min):</b> fill the dashboard, run the six decision rules, and lock the coming week's
+          calendar. <b>Owner:</b> whoever owns content strategy — not Hrithik.</p>
+          <p><b>Every fortnight (60 min):</b> re-read the §03 stage pass marks and re-cut anything that has failed two
+          weeks running.</p>
+        </div>
+        <div class="callout gold">
+          <div class="lbl">The one metric to protect</div>
+          <p>If only one number is watched, watch <b>revenue per 1,000 impressions</b>. It is the only metric that
+          compares a Reel, a carousel, a Short and a live session on equal terms — and it is the one that tells you
+          whether the next two weeks of effort is being spent in the right place.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ ROADMAP ============================ -->
+<section id="roadmap">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">09 · Beyond the fortnight</div>
+      <h2>What this plan is building toward</h2>
+      <p class="lede">
+        Two weeks is enough to prove the pipeline works and not enough to prove it scales. This is the 30 / 60 / 90-day
+        sequence for turning a fortnight of testing into a compounding asset.
+      </p>
+    </div>
+
+    <div class="grid g3 rv" style="margin-bottom:40px">
+      <div class="card accent-top">
+        <span class="card-idx">DAYS 1–30 · PROVE</span>
+        <h3>Instrument and stabilise</h3>
+        <ul style="font-size:13.6px;padding-left:17px;line-height:1.85;color:#39424F">
+          <li>UTM + code + landing page live before 23 Nov</li>
+          <li>Publish the two long-form videos and both lives</li>
+          <li>Fill the dashboard every week without exception</li>
+          <li>Identify the single best-performing hook in the fortnight</li>
+          <li>Publish the Roadmap 2027 gated PDF as a permanent lead magnet</li>
+        </ul>
+        <p class="small" style="margin-top:12px">Exit criterion · ≥900 registrations, ≥135 sales, ≥45% show-rate</p>
+      </div>
+      <div class="card accent-teal">
+        <span class="card-idx">DAYS 31–60 · SCALE</span>
+        <h3>Serialise the winners</h3>
+        <ul style="font-size:13.6px;padding-left:17px;line-height:1.85;color:#39424F">
+          <li>Turn the winning format into a recurring series with a name and a fixed slot</li>
+          <li>Add one weekly live session — a fixed day and time builds habit</li>
+          <li>Launch the live résumé clinic as a monthly flagship</li>
+          <li>Add a student-proof asset every week, sourced automatically from the community</li>
+          <li>Start testing paid promotion only on assets already proven to convert organically</li>
+        </ul>
+        <p class="small" style="margin-top:12px">Exit criterion · 2,000+ registrations/month, blended CAC under ₹350</p>
+      </div>
+      <div class="card accent-gold">
+        <span class="card-idx">DAYS 61–90 · COMPOUND</span>
+        <h3>Build the owned audience</h3>
+        <ul style="font-size:13.6px;padding-left:17px;line-height:1.85;color:#39424F">
+          <li>Own the email list — the only asset the algorithm cannot take back</li>
+          <li>Launch a free weekly newsletter: "The Analyst's Cut", written in the Bain essay register</li>
+          <li>Release the 50+ case-study library as a tiered product</li>
+          <li>Turn the top 5 teardowns into an email sequence that ends in the live session</li>
+          <li>Delegate one full pillar to the team with this dashboard as the brief</li>
+        </ul>
+        <p class="small" style="margin-top:12px">Exit criterion · 15,000 email subscribers, revenue per 1K impr. up 40%</p>
+      </div>
+    </div>
+
+    <div class="grid g-2-1 rv">
+      <div class="card">
+        <span class="card-idx">RISKS &amp; MITIGATIONS</span>
+        <div class="tbl-scroll" style="margin-top:12px">
+          <table>
+            <thead><tr><th>Risk</th><th>Likelihood</th><th>Impact</th><th>Mitigation</th></tr></thead>
+            <tbody>
+              <tr><td class="title">Creator-economy content crowds out BA content</td><td>Medium</td><td>High</td><td class="kpi">Hard cap reach at 50% of YouTube effort; the reach pillar exists to feed the authority pillar</td></tr>
+              <tr><td class="title">"Comment LINK" volume outgrows manual DMs</td><td>High</td><td>Medium</td><td class="kpi">Automate the keyword reply in week 1; it is the single highest-leverage hour in the plan</td></tr>
+              <tr><td class="title">Live session flops on show-rate</td><td>Medium</td><td>High</td><td class="kpi">Send a WhatsApp reminder at T−2h; value block before any pitch; replay auto-DM within 5 minutes of the end</td></tr>
+              <tr><td class="title">Earnings-disclosure content attracts scrutiny</td><td>Medium</td><td>Medium</td><td class="kpi">Keep the existing disclaimer on every earnings asset; never claim profit where the metric is revenue</td></tr>
+              <tr><td class="title">Student proof assets need consent</td><td>Certain</td><td>High</td><td class="kpi">Written consent and name-usage permission before publishing; keep a signed release on file</td></tr>
+              <tr><td class="title">Two-week data is too small a sample</td><td>Medium</td><td>Medium</td><td class="kpi">Judge on directional movement and comment quality, not on single-asset view deltas</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div>
+        <div class="card accent-teal" style="margin-bottom:18px">
+          <span class="card-idx">OWNERSHIP</span>
+          <h3>Who does what</h3>
+          <ul style="font-size:13.6px;padding-left:17px;line-height:1.85;color:#39424F">
+            <li><b>Hrithik</b> — on-camera, live sessions, final cut approval, the closing 10 minutes of every live</li>
+            <li><b>Content lead</b> — hooks, titles, thumbnails, calendar, dashboard</li>
+            <li><b>Editor</b> — assembly, captions, derivative cuts (Shorts/Reels/carousels)</li>
+            <li><b>Ops</b> — landing page, UTMs, codes, DM automation, reminder WhatsApps</li>
+            <li><b>Analyst Club community</b> — supplies proof assets, résumé submissions, live questions</li>
+          </ul>
+        </div>
+        <div class="callout">
+          <div class="lbl">The one-sentence version</div>
+          <p style="font-size:15px;color:var(--ink)"><b>Stop publishing reach and hope it converts. Give every asset one
+          job, one CTA, and one measurable pass mark — then let the dashboard decide what comes next.</b></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ APPENDIX ============================ -->
+<section id="appendix">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">Appendix · Data sources &amp; assumptions</div>
+      <h2>Everything in this document is traceable</h2>
+    </div>
+    <div class="grid g2 rv">
+      <div class="card">
+        <span class="card-idx">OBSERVED DATA</span>
+        <ul style="font-size:13.6px;padding-left:17px;line-height:1.85;color:#39424F">
+          <li>Instagram profile &amp; post-level metrics — @hrithikmehlawat (172,952 followers, 946 following; individual post views, likes and comments as listed in §01)</li>
+          <li>YouTube channel metrics — @hrithikmehlawat (324K subscribers, 47.8M lifetime views, ~1.1M views/month growth, 595 uploads, 4.39% like rate, ~41K average long-form views) via third-party channel analytics trackers</li>
+          <li>LinkedIn profile &amp; activity — ~43K followers, recent post register and cadence</li>
+          <li>Analyst Club product page — ₹4,999 (from ₹8,999), 8-week structure, 4,000+ reviews at 4.6★, 2,000+ students trained, curriculum contents, employer logos</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="card-idx">MODELLING ASSUMPTIONS — STATED, NOT HIDDEN</span>
+        <ul style="font-size:13.6px;padding-left:17px;line-height:1.85;color:#39424F">
+          <li>Engagement rate 3.0% of impressions — derived from the observed 3% comment-to-like ratio on the highest-intent Instagram asset</li>
+          <li>Registration rate 7% of engaged viewers — benchmarked to comment-to-DM behaviour observed on the "Comment LINK" posts</li>
+          <li>Show-rate 40% and registration→sale 15% — conservative for a ₹4,999 low-ticket education product with an existing warm audience</li>
+          <li>Revenue per asset attributed via UTM and unique code; blended, not last-click</li>
+          <li>Channel role scores in Fig. 03 and competitor positions in Fig. 05 are analyst assessments, not measured data — they are used to direct effort, not to forecast revenue</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FOOTER ============================ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Two-Week Content Strategy</h4>
+        <p>Prepared for Hrithik Mehlawat — Founder, Analyst Club.<br>
+        Period covered: 23 November – 6 December 2026.<br>
+        Built on live public channel data as of November 2026.</p>
+      </div>
+      <div>
+        <h4>Sections</h4>
+        <a href="#audit">Channel audit</a>
+        <a href="#position">Positioning</a>
+        <a href="#system">Operating system</a>
+        <a href="#calendar">Calendar</a>
+      </div>
+      <div>
+        <h4>Deliverables</h4>
+        <a href="#youtube">YouTube concepts</a>
+        <a href="#shortform">Short-form scripts</a>
+        <a href="#linkedin">LinkedIn post</a>
+        <a href="#analytics">Measurement</a>
+      </div>
+      <div>
+        <h4>Assets</h4>
+        <a href="#appendix">Data sources</a>
+        <a href="#roadmap">30/60/90 roadmap</a>
+        <a href="#summary">Executive summary</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Prepared by Saniya Rani · Strategy document · November 2026</span>
+      <span>Figures generated from observed channel data</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ================= Progress bar + scroll spy ================= */
+const prog = document.getElementById('progress');
+const navLinks = [...document.querySelectorAll('#navlinks a')];
+const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+
+function onScroll(){
+  const h = document.documentElement.scrollHeight - window.innerHeight;
+  prog.style.width = (window.scrollY / h * 100) + '%';
+  let cur = 0;
+  sections.forEach((s,i)=>{ if(s.getBoundingClientRect().top <= 120) cur = i; });
+  navLinks.forEach((a,i)=>a.classList.toggle('active', i===cur));
+}
+window.addEventListener('scroll', onScroll, {passive:true});
+onScroll();
+
+/* ================= Reveal on scroll ================= */
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+},{threshold:0.08, rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+/* ================= Counter animation ================= */
+const counters = document.querySelectorAll('[data-count]');
+const cio = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(!e.isIntersecting) return;
+    const el = e.target;
+    const target = parseFloat(el.dataset.count);
+    const dec = parseInt(el.dataset.dec||'0');
+    const pre = el.dataset.prefix||'';
+    const suf = el.dataset.suffix||'';
+    const t0 = performance.now(), dur = 1400;
+    (function tick(now){
+      const p = Math.min(1,(now-t0)/dur);
+      const eased = 1 - Math.pow(1-p, 3);
+      const v = target*eased;
+      el.textContent = pre + (dec ? v.toFixed(dec) : Math.round(v).toLocaleString('en-IN')) + suf;
+      if(p<1) requestAnimationFrame(tick);
+    })(t0);
+    cio.unobserve(el);
+  });
+},{threshold:0.4});
+counters.forEach(c=>cio.observe(c));
+
+/* ================= Calendar filter ================= */
+const rows = [...document.querySelectorAll('#calendar-table tbody tr')];
+const fbtns = [...document.querySelectorAll('.fbtn')];
+fbtns.forEach(b=>{
+  b.addEventListener('click',()=>{
+    fbtns.forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    const f = b.dataset.f;
+    rows.forEach(r=>{
+      const show = (f==='all') || (f==='reach'||f==='authority'||f==='conversion' ? r.dataset.obj===f : r.dataset.plat===f);
+      r.style.display = show ? '' : 'none';
+    });
+  });
+});
+
+/* ================= Accordion ================= */
+document.querySelectorAll('.acc-head').forEach(h=>{
+  h.addEventListener('click',()=>{
+    const a = h.parentElement;
+    const open = a.classList.contains('open');
+    document.querySelectorAll('.acc.open').forEach(x=>x.classList.remove('open'));
+    if(!open) a.classList.add('open');
+  });
+});
+
+/* ================= Copy to clipboard ================= */
+const rawScripts = {
+script1: `Raj Shamani came to Mumbai with seventy thousand rupees in 2021.
+Two years later, he was earning twelve crore a year.
+
+Now here is the thing nobody tells you.
+He did not get lucky. He built a system — and the system has three parts.
+
+Part one: an audience he owns, not one he rents.
+Part two: a product that sells while he sleeps.
+Part three: a price that goes up every quarter.
+
+Most people build only part one.
+That is why most creators are exhausted, and broke.
+
+I have spent four years breaking down exactly this — in Bain's frameworks, on my channel — and right now I am running the full Business Analyst Roadmap 2027 live session.
+
+If you want the teardown, comment FRAMEWORK and I will send it to you.`,
+script2: `I reviewed twenty résumés this week.
+Three of them were immediately shortlisted.
+Here is the difference.
+
+Every single one of them started with the same line:
+"Results-driven professional with a passion for analytics."
+
+That sentence tells me nothing.
+
+The three that got shortlisted opened with a number.
+"Reduced reporting cycle from two weeks to two minutes."
+"Mapped funnel for 50,000 users across three channels."
+"Cut inventory write-offs by eighteen percent."
+
+Here is what nobody tells you.
+A hiring manager reads roughly seven seconds of your first line.
+If there is no number in it, they have already decided.
+
+And before you rewrite anything — comment AUDIT.
+I am picking five of your résumés to review on a live clinic this Sunday.`,
+post: `A year ago I left Bain.
+No team. No funding. No guarantee. No plan.
+
+Some days it felt like quitting.
+
+Here's what nobody tells you about leaving a top consulting firm to build something of your own.
+
+The first year is not about money.
+It is about learning whether you can build a system without someone else's logo behind you.
+
+Mine was not a smooth curve. It was a series of small, unglamorous decisions — a post that flopped, a student who did not get placed, a live class with four people in it.
+
+What I did learn:
+Community compounds. Because this is mine. Built from scratch. Built with purpose.
+
+And the part nobody warns you about:
+You will do the work of a much bigger team for a long time.
+That is not failure. That is the tax on being early.
+
+If you are standing at the same crossroads — leaving a good job to build something of your own — I am running a free live session on the Business Analyst Roadmap 2027 this Sunday.
+
+Comment "ROADMAP" and I will send you the invitation.
+No pitch. Just the system I used.
+
+What is the crossroads you are standing at? I would genuinely like to know.`
+};
+document.querySelectorAll('[data-copy]').forEach(btn=>{
+  btn.addEventListener('click',async()=>{
+    const key = btn.dataset.copy;
+    const text = key.startsWith('script') ? rawScripts[key] : rawScripts.post;
+    try{ await navigator.clipboard.writeText(text); }
+    catch(e){
+      const ta=document.createElement('textarea'); ta.value=text; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); }catch(_){}
+      ta.remove();
+    }
+    const orig = btn.textContent;
+    btn.textContent = 'Copied ✓';
+    btn.classList.add('done');
+    setTimeout(()=>{ btn.textContent = orig; btn.classList.remove('done'); }, 1900);
+  });
+});
+
+/* ================= Funnel simulator ================= */
+const S = {
+  imp:  document.getElementById('s-imp'),
+  eng:  document.getElementById('s-eng'),
+  reg:  document.getElementById('s-reg'),
+  show: document.getElementById('s-show'),
+  sale: document.getElementById('s-sale'),
+  price:document.getElementById('s-price')
+};
+const inr = n => '₹' + Math.round(n).toLocaleString('en-IN');
+function fmt(n){ return Math.round(n).toLocaleString('en-IN'); }
+
+function calc(){
+  const imp = +S.imp.value;
+  const engR = +S.eng.value/10;      // percent
+  const regR = +S.reg.value/10;      // percent
+  const showR= +S.show.value/100;
+  const saleR= +S.sale.value/100;
+  const price= +S.price.value;
+
+  document.getElementById('v-imp').textContent  = fmt(imp);
+  document.getElementById('v-eng').textContent  = engR.toFixed(1)+'%';
+  document.getElementById('v-reg').textContent  = regR.toFixed(1)+'%';
+  document.getElementById('v-show').textContent = Math.round(showR*100)+'%';
+  document.getElementById('v-sale').textContent = Math.round(saleR*100)+'%';
+  document.getElementById('v-price').textContent= inr(price);
+
+  const engaged = imp*engR;
+  const regs    = engaged*regR;
+  const att     = regs*showR;
+  const sales   = regs*saleR;
+  const rev     = sales*price;
+
+  document.getElementById('o-imp').textContent  = fmt(imp);
+  document.getElementById('o-eng').textContent  = fmt(engaged);
+  document.getElementById('o-reg').textContent  = fmt(regs);
+  document.getElementById('o-att').textContent  = fmt(att);
+  document.getElementById('o-sale').textContent = fmt(sales);
+  document.getElementById('o-rev').textContent  = rev>=100000 ? '₹'+(rev/100000).toFixed(2)+'L' : inr(rev);
+
+  const per1k = imp>0 ? (rev/(imp/1000)) : 0;
+  document.getElementById('sim-note').innerHTML =
+    'Revenue per 1,000 impressions: <b style="color:#F2EDE4">'+inr(per1k)+'</b> &nbsp;·&nbsp; '+
+    'Cost of a 10-point lift in registration rate: <b style="color:#F2EDE4">'+fmt(engaged*0.1*saleR)+' sales</b><br>'+
+    'The plan baseline (430K impressions → 900 registrations → 135 sales → ₹6.75L) sits at a '+inr(per1k)+' return per 1,000 impressions.';
+}
+Object.values(S).forEach(s=>s.addEventListener('input',calc));
+calc();
+
+/* ================= Print ================= */
+window.addEventListener('beforeprint',()=>{
+  document.querySelectorAll('.rv').forEach(e=>e.classList.add('in'));
+  rows.forEach(r=>r.style.display='');
+});
+</script>
+
+</body></html>
